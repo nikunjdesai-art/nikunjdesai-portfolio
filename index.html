@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikunj Desai · Governance Portfolio</title>
+<meta name="description" content="Data &amp; AI Governance portfolio: trusted data, clear accountability, and AI that reaches production responsibly.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23fafaf7'%3END%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fafaf7; --surface:#ffffff; --surface-alt:#f2efe8;
+  --ink:#171717; --muted:#555555; --border:#e4e1d8;
+  --primary:#0f2a4a; --primary-hover:#1a3d66; --primary-soft:#e3e8ef;
+  --accent:#c85c3c; --accent-hover:#b04b2e; --accent-soft:#f4e4dd;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --r:8px; --r-lg:12px;
+  --shadow:0 1px 2px rgba(15,42,74,.04),0 1px 3px rgba(15,42,74,.06);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:80px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+a:hover{color:var(--accent)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 var(--s3)}
+
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(250,250,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:64px;flex-wrap:wrap}
+.logo{font:700 20px var(--serif);color:var(--primary);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.nav a{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:500}
+.nav a:hover{color:var(--accent)}
+.nav a.dash{color:var(--accent)}
+.menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:var(--r);padding:6px 12px;font:500 14px var(--sans);color:var(--ink);cursor:pointer}
+
+/* type */
+.eyebrow{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 var(--s1)}
+h1{font:700 clamp(40px,6vw,60px)/1.08 var(--serif);letter-spacing:-.02em;color:var(--primary);margin:0 0 var(--s1)}
+h2{font:700 32px/1.2 var(--serif);letter-spacing:-.01em;color:var(--primary);margin:0}
+h3{font:600 18px/1.35 var(--serif);color:var(--ink);margin:0}
+.sub{color:var(--muted);margin:var(--s1) 0 0;max-width:40rem}
+.small{font-size:13px;color:var(--muted)}
+.meta{font:500 12px var(--mono);color:var(--muted);letter-spacing:.02em}
+
+/* hero */
+.hero{padding:var(--s6) 0 var(--s5)}
+.role{font:400 22px var(--serif);color:var(--accent);margin:0 0 var(--s2)}
+.lede{font-size:19px;color:var(--muted);max-width:38rem;margin:0 0 var(--s3)}
+.facts{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin:0 0 var(--s4);padding:0;list-style:none;color:var(--muted);font-size:14px}
+.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+.actions{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.btn{display:inline-block;font:600 14px var(--sans);padding:10px 18px;border-radius:var(--r);border:1px solid var(--border);background:var(--surface);color:var(--ink);text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{border-color:var(--primary);color:var(--primary)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.primary:hover{background:var(--primary-hover);border-color:var(--primary-hover);color:#fff}
+
+/* sections */
+section{padding:var(--s5) 0;border-top:1px solid var(--border);scroll-margin-top:72px}
+.head{margin-bottom:var(--s4)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s3);box-shadow:var(--shadow)}
+.grid{display:grid;gap:var(--s3);grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.prose p{margin:0 0 var(--s2);max-width:46rem}
+.label{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:var(--s3) 0 var(--s1)}
+
+/* chips: one neutral style + one tag style */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.chip{font-size:13px;line-height:1.4;padding:4px 10px;border-radius:999px;background:var(--surface-alt);color:var(--ink)}
+.tag{display:inline-block;font:600 11px var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:var(--r);background:var(--primary-soft);color:var(--primary)}
+
+/* arsenal */
+.arsenal h3{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:var(--s2)}
+
+/* projects: one card pattern */
+.filters{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s3)}
+.filters .btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.projects{display:grid;gap:var(--s3);grid-template-columns:repeat(2,minmax(0,1fr))}
+.project{display:flex;flex-direction:column}
+.project[hidden]{display:none}
+.project .top-row{display:flex;align-items:center;justify-content:space-between;gap:var(--s1);margin-bottom:var(--s2)}
+.project p.blurb{color:var(--muted);margin:var(--s1) 0 0}
+.project figure{margin:var(--s3) 0 0;padding:var(--s2);background:var(--surface-alt);border-radius:var(--r)}
+.project figure img{max-height:420px;width:auto;margin:0 auto}
+.project figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:var(--s1)}
+.results{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.results li{font-size:14px;padding-left:14px;position:relative}
+.results li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.prov{font-size:12px;color:var(--muted);margin:var(--s1) 0 0}
+.story-btn{margin-top:var(--s3);align-self:flex-start}
+.story{margin:var(--s3) 0 0;padding:var(--s2) 0 0 20px;border-top:1px solid var(--border);display:none}
+.story.open{display:block}
+.story li{margin-bottom:var(--s1);color:var(--muted);font-size:14px}
+.story strong{color:var(--ink);font-weight:600}
+.project .pbody{min-width:0}
+.project.has-image{grid-column:1/-1;flex-direction:row;gap:var(--s4);align-items:flex-start}
+.project.has-image .pbody{flex:1}
+.project.has-image figure{flex:0 0 300px;margin:0}
+
+/* experience */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--border);margin-left:6px}
+.job{position:relative;padding:0 0 var(--s3) var(--s4)}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-8px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.job .org{color:var(--accent);font-weight:600;font-size:15px;margin-top:2px}
+.job ul{margin:var(--s2) 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.job li{margin-bottom:4px}
+.job .row{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;align-items:baseline}
+
+footer{border-top:1px solid var(--border);padding:var(--s4) 0 var(--s5);display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2);font-size:14px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3)}
+footer a{text-decoration:none;font-weight:500}
+
+@media (max-width:760px){
+  :root{--s5:40px;--s6:48px}
+  .wrap{padding:0 20px}
+  .menu-btn{display:block}
+  .nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:var(--s1)}
+  .nav.open{display:flex}
+  .nav a{padding:10px 0;border-top:1px solid var(--border)}
+  .grid,.projects{grid-template-columns:1fr}
+  .project.has-image{flex-direction:column}
+  .project.has-image figure{flex:none;width:100%}
+  h2{font-size:26px}
+  .card{padding:20px}
+  .job{padding-left:var(--s3)}
+  footer{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/">Nikunj Desai</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Governance portfolio</p>
+    <h1>Nikunj Desai</h1>
+    <p class="role">Data &amp; AI Governance</p>
+    <p class="lede">Building the foundation for trusted AI: governed data, clear accountability, and AI that reaches production responsibly.</p>
+    <ul class="facts"><li>New York</li><li>Founder, Before the Prompt</li><li>Host, Governing Intelligence</li></ul>
+    <div class="actions">
+      <a class="btn primary" href="#projects">View projects</a>
+      <a class="btn" href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a class="btn" href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a>
+      <a class="btn" href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="head"><p class="eyebrow">01</p><h2>About me</h2></div>
+    <div class="grid">
+      <div class="prose">
+        <p>I work on the part of AI that decides whether it ever reaches production: trusted data, clear ownership, and governance that holds up under scrutiny. My career began in regulatory reporting and reference data at Goldman Sachs and Morgan Stanley, moved into data risk and data quality at UBS, and led to data and AI strategy at Marsh McLennan.</p>
+        <p>In January 2026 I founded Before the Prompt, a research and community platform for Data and AI leaders, home to the Governing Intelligence podcast, an invite-only CDO roundtable, and the Enterprise AI Signals briefing. I also write for CDO Magazine.</p>
+        <p>From May to November 2026 I completed a postgraduate program in AI and machine learning at the University of Texas, so I can govern these systems with a builder's understanding of how they work.</p>
+      </div>
+      <div class="card">
+        <h3>Frameworks I have authored</h3>
+        <ul class="chips" style="margin-top:16px"><li class="chip">BRIDGE</li><li class="chip">Pilot Purgatory</li><li class="chip">Adaptability Intelligence</li><li class="chip">Term Harvest</li><li class="chip">Process Debt</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="head"><p class="eyebrow">02</p><h2>Technical arsenal</h2><p class="sub">The core skills I rely on, grouped by area.</p></div>
+    <div class="grid arsenal">
+      <div class="card"><h3>Governance</h3><ul class="chips"><li class="chip">Data governance</li><li class="chip">AI governance</li><li class="chip">Data quality</li><li class="chip">Lineage and metadata</li><li class="chip">Critical data elements</li><li class="chip">Data classification</li><li class="chip">BCBS 239</li><li class="chip">NIST AI RMF</li><li class="chip">Model risk (SR 11-7)</li><li class="chip">GDPR · CCPA</li></ul></div>
+      <div class="card"><h3>AI / ML</h3><ul class="chips"><li class="chip">Gradient Boosting · XGBoost</li><li class="chip">Neural networks</li><li class="chip">RAG and vector search</li><li class="chip">LLM evaluation</li><li class="chip">Prompt optimization</li><li class="chip">Multi-agent systems</li><li class="chip">Responsible AI guardrails</li></ul></div>
+      <div class="card"><h3>Tools</h3><ul class="chips"><li class="chip">Python</li><li class="chip">scikit-learn</li><li class="chip">SQL</li><li class="chip">Databricks</li><li class="chip">Informatica CDGC</li><li class="chip">Alteryx</li><li class="chip">Tableau</li><li class="chip">LangChain · LangGraph</li><li class="chip">Docker · Flask · Streamlit</li></ul></div>
+      <div class="card"><h3>Certifications</h3><ul class="chips"><li class="chip">Alteryx Designer Core</li><li class="chip">CISI Investment Banking Operations Professional</li><li class="chip">Data Governance Change Management, ANCHOR Your Change (Feb 2026)</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="head"><p class="eyebrow">03</p><h2>Featured projects</h2><p class="sub">Applied AI and ML work, with the skills each project built. All result figures are provisional while numbers are being confirmed.</p></div>
+    <div class="filters" id="filters"></div>
+    <div class="projects" id="project-list"></div>
+  </section>
+
+  <section id="experience">
+    <div class="head"><p class="eyebrow">04</p><h2>Work experience</h2></div>
+    <ol class="timeline">
+      <li class="job"><div class="card"><div class="row"><h3>Founder</h3><span class="meta">Jan 2026 – Present · New York</span></div><div class="org">Before the Prompt</div><ul><li>Research and community platform for Data and AI leaders, on trusted data, AI governance and responsible execution.</li><li>Hosts the Governing Intelligence podcast, an invite-only CDO roundtable, and the Enterprise AI Signals briefing.</li><li>Authored the BRIDGE, Pilot Purgatory, Adaptability Intelligence, Term Harvest and Process Debt frameworks.</li><li>Contributing writer at CDO Magazine.</li></ul></div></li>
+      <li class="job"><div class="card"><div class="row"><h3>Vice President, Data &amp; AI Strategy</h3><span class="meta">2022 – Oct 2025</span></div><div class="org">Marsh McLennan</div><ul><li>Led enterprise data governance and AI strategy, including frameworks for semantic governance, data quality measurement and AI readiness.</li><li>Set up AI usage governance controls aligned to firm risk and compliance policy.</li><li>Standardized 400+ data terms into 80 enterprise definitions.</li></ul></div></li>
+      <li class="job"><div class="card"><div class="row"><h3>Associate, Data Risk &amp; Data Quality</h3><span class="meta">2017 – 2022</span></div><div class="org">UBS</div><ul><li>Built and ran the data quality function, with automated monitoring in Alteryx.</li><li>Reconciliation and exception reporting across 20,000+ controls aligned to BCBS 239.</li></ul></div></li>
+      <li class="job"><div class="card"><div class="row"><h3>Reference Data Analyst</h3><span class="meta">2015 – 2017</span></div><div class="org">Morgan Stanley</div><ul><li>Managed reference data for equities, listed derivatives and corporate actions, and took part in data incident review.</li></ul></div></li>
+      <li class="job"><div class="card"><div class="row"><h3>Regulatory Reporting Analyst</h3><span class="meta">2013 – 2015</span></div><div class="org">Goldman Sachs</div><ul><li>Delivered EMIR, UK FATCA and derivative regulatory reporting across EMEA jurisdictions.</li></ul></div></li>
+    </ol>
+  </section>
+
+  <section id="education">
+    <div class="head"><p class="eyebrow">05</p><h2>Education</h2></div>
+    <div class="grid"><div class="card"><h3>Postgraduate Program in AI and Machine Learning: Business Applications</h3><div class="org" style="color:var(--accent);font-weight:600;font-size:15px;margin-top:6px">University of Texas at Austin, with Great Learning</div><p class="meta" style="margin:6px 0 0">May 2026 – Nov 2026</p></div></div>
+  </section>
+
+  <footer>
+    <span>© 2026 Nikunj Desai · Governance portfolio</span>
+    <nav><a href="/">Home</a><a href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a><a href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a></nav>
+  </footer>
+</main>
+
+<script>
+/* ===== Projects: add a new project by appending one object here. =====
+   Fields: id, category, title, date (optional), blurb, skills[], results[] (provisional),
+   image {src, alt, caption} (optional), story [[title, detail], ...] (optional). */
+var PROJECTS = [
+  { id:"superkart", category:"Machine Learning", title:"SuperKart Sales Forecasting", date:"Dec 2026",
+    blurb:"A model that forecasts revenue for each product-store record from product and store attributes, so a supermarket and food-mart chain can plan inventory and regional sales. Tuned with cross-validation, then packaged as a Flask API and Streamlit app in Docker.",
+    skills:["Gradient Boosting regression","Feature engineering","Cross-validated grid search","Model evaluation (RMSE, MAE, MAPE)","Flask API","Streamlit","Docker","GitHub","Python","scikit-learn","joblib"],
+    results:["Test RMSE 299.89, 6.2% lower after tuning","MAE 129.23 (from 151.88)","MAPE 5.72% (from 6.53%)"],
+    image:{src:"assets/superkart-diagram.png",alt:"Flow diagram of the SuperKart forecasting approach: prepare data, split, baseline, cross-validated tuning, select best configuration, check held-out errors, then recommended next steps.",caption:"Approach diagram"},
+    story:[["Prepare the data","Product and store attributes in, revenue per product-store record out. Numeric features kept, categories encoded."],["Hold back unseen records","A 70/30 train and test split (provisional); settings tuned on the training side only."],["Baseline, then search","Gradient Boosting baseline, then a 3-fold cross-validated grid search over tree count, depth, subsample and max_features, picked on validation R²."],["Check held-out errors","Refit the best configuration (50 trees, depth 5, subsample 0.8, max_features 1.0, all provisional) and compare RMSE, MAE and MAPE."],["Next steps","Validate on future periods and by outlet and category, and confirm the API serves the tuned model."]] },
+  { id:"wind", category:"Machine Learning", title:"Wind Turbine Failure Detection",
+    blurb:"An early-warning model that flags gearbox and bearing faults from turbine sensor readings, where faults are rare. Positioned as a review filter for engineers rather than an automatic shutdown.",
+    skills:["Imbalanced classification","Decision Tree","Random Forest","Gradient Boosting","XGBoost","Neural network","Recall-first model selection","Time-based validation","RandomizedSearchCV","Python","scikit-learn"],
+    results:["97.8% of faults caught on test data (recall)","Precision 0.534"] },
+  { id:"rag", category:"GenAI & Agents", title:"Grounded Financial RAG", date:"Aug 2026",
+    blurb:"An assistant that answers broker-style questions from financial news, prices and regulatory filings, with each answer grounded in the source documents.",
+    skills:["Retrieval-augmented generation","Document chunking","Vector search (ChromaDB)","LLM evaluation (LLM-as-judge)","Prompt optimization","LangChain","DeepEval","OpenAI API"],
+    results:["Faithfulness 0.773 to 0.937","Completeness 0.757 to 0.862","Trade-off: relevance 0.685 to 0.595"] },
+  { id:"agents", category:"GenAI & Agents", title:"Last-Mile Delivery Exception Handling", date:"Oct 2026",
+    blurb:"A proof of concept in which AI agents review delivery problems, recommend a policy-compliant fix, escalate when needed, and draft the customer message.",
+    skills:["Multi-agent orchestration (LangGraph)","Agent and critic review loops","Tool calling","Policy lookup with citations","Responsible AI guardrails","Prompt-injection checks","Human escalation rules","Python","SQLite"],
+    results:["80% task completion across 10 test scenarios","100% tool-call accuracy"] }
+];
+
+(function(){
+  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+  var list=document.getElementById("project-list");
+  PROJECTS.forEach(function(p){
+    var card=el("article","card project"); card.dataset.category=p.category; var c=el("div","pbody"); card.appendChild(c);
+    var top=el("div","top-row"); top.appendChild(el("span","tag",p.category)); if(p.date) top.appendChild(el("span","meta",p.date)); c.appendChild(top);
+    c.appendChild(el("h3",null,p.title));
+    c.appendChild(el("p","blurb",p.blurb));
+    c.appendChild(el("p","label","Skills learned"));
+    var ul=el("ul","chips"); p.skills.forEach(function(s){ ul.appendChild(el("li","chip",s)); }); c.appendChild(ul);
+    if(p.results&&p.results.length){
+      c.appendChild(el("p","label","Results"));
+      var r=el("ul","results"); p.results.forEach(function(s){ r.appendChild(el("li",null,s)); }); c.appendChild(r);
+      c.appendChild(el("p","prov","Provisional: numbers being confirmed."));
+    }
+    if(p.image){ card.classList.add("has-image"); var f=el("figure"); var i=document.createElement("img"); i.src=p.image.src; i.alt=p.image.alt; f.appendChild(i); if(p.image.caption) f.appendChild(el("figcaption",null,p.image.caption)); card.appendChild(f); }
+    if(p.story){
+      var b=el("button","btn story-btn","Project story"); b.type="button";
+      var ol=el("ol","story"); p.story.forEach(function(s){ var li=el("li"); li.appendChild(el("strong",null,s[0]+". ")); li.appendChild(document.createTextNode(s[1])); ol.appendChild(li); });
+      b.addEventListener("click",function(){ var o=ol.classList.toggle("open"); b.textContent=o?"Hide project story":"Project story"; });
+      c.appendChild(b); c.appendChild(ol);
+    }
+    list.appendChild(card);
+  });
+  var cats=["All"]; PROJECTS.forEach(function(p){ if(cats.indexOf(p.category)<0) cats.push(p.category); });
+  var fw=document.getElementById("filters");
+  cats.forEach(function(cat,idx){
+    var b=el("button","btn",cat); b.type="button"; b.setAttribute("aria-pressed",idx===0?"true":"false");
+    b.addEventListener("click",function(){
+      fw.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+      list.querySelectorAll(".project").forEach(function(card){ card.hidden=!(cat==="All"||card.dataset.category===cat); });
+    });
+    fw.appendChild(b);
+  });
+  var mb=document.querySelector(".menu-btn"), nav=document.getElementById("nav");
+  mb.addEventListener("click",function(){ var o=nav.classList.toggle("open"); mb.setAttribute("aria-expanded",o); mb.textContent=o?"Close":"Menu"; });
+  nav.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ nav.classList.remove("open"); mb.textContent="Menu"; mb.setAttribute("aria-expanded","false"); }); });
+})();
+</script>
+</body>
+</html>
