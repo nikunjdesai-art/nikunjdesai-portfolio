@@ -4,274 +4,761 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nikunj Desai · Governance Portfolio</title>
-<meta name="description" content="Data &amp; AI Governance portfolio: trusted data, clear accountability, and AI that reaches production responsibly.">
+<meta name="description" content="Data quality, data governance and AI assurance portfolio: trusted data, clear accountability, and AI that reaches production responsibly.">
+<meta name="theme-color" content="#0f2a4a">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23fafaf7'%3END%3C/text%3E%3C/svg%3E">
 <style>
-:root{
-  --bg:#fafaf7; --surface:#ffffff; --surface-alt:#f2efe8;
-  --ink:#171717; --muted:#555555; --border:#e4e1d8;
-  --primary:#0f2a4a; --primary-hover:#1a3d66; --primary-soft:#e3e8ef;
-  --accent:#c85c3c; --accent-hover:#b04b2e; --accent-soft:#f4e4dd;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --r:8px; --r-lg:12px;
-  --shadow:0 1px 2px rgba(15,42,74,.04),0 1px 3px rgba(15,42,74,.06);
-  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:80px;
+:root {
+  --color-bg: #fafaf7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f2efe8;
+  --color-ink: #171717;
+  --color-muted: #555555;
+  --color-border: #e4e1d8;
+  --color-primary: #0f2a4a;
+  --color-primary-hover: #1a3d66;
+  --color-primary-soft: #e3e8ef;
+  --color-accent: #c85c3c;
+  --color-accent-hover: #b04b2e;
+  --color-accent-soft: #f4e4dd;
+  --cat-gov-bg: #e3e8ef; --cat-gov-fg: #0f2a4a;
+  --cat-dq-bg: #f4e4dd; --cat-dq-fg: #b04b2e;
+  --cat-ai-bg: #ece2ec; --cat-ai-fg: #6e3a6e;
+  --cat-ml-bg: #d9e8df; --cat-ml-fg: #2b6e4f;
+  --cat-gen-bg: #f0e6c8; --cat-gen-fg: #8a6f1a;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius-sm: 4px; --radius-md: 8px; --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(15, 42, 74, 0.04), 0 1px 3px rgba(15, 42, 74, 0.06);
+  --shadow-md: 0 4px 10px rgba(15, 42, 74, 0.06), 0 8px 24px rgba(15, 42, 74, 0.08);
+  --container: 72rem;
+  --transition: 0.2s ease;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-a{color:var(--primary);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
-a:hover{color:var(--accent)}
-.wrap{max-width:72rem;margin:0 auto;padding:0 var(--s3)}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+img, svg { max-width: 100%; }
+a { color: var(--color-primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color var(--transition); }
+a:hover { color: var(--color-accent); }
+h1, h2, h3, h4 { font-family: var(--font-serif); color: var(--color-primary); line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+h1 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.25rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem); }
+h3 { font-size: 1.35rem; }
+.eyebrow { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-accent); font-weight: 600; display: block; margin-bottom: 0.5rem; }
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 1.5rem; }
+.section { padding: 5rem 0; }
+.section-alt { background: var(--color-surface-alt); }
+.section__head { text-align: center; margin-bottom: 2.25rem; }
+.section__head h2 { margin-bottom: 0; }
+.section__head .sub { color: var(--color-muted); max-width: 40rem; margin: 0.75rem auto 0; font-size: 1rem; }
+.section__note { text-align: center; color: var(--color-muted); font-size: 0.88rem; max-width: 40rem; margin: -1.25rem auto 2rem; }
 
-/* nav */
-.top{position:sticky;top:0;z-index:20;background:rgba(250,250,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:64px;flex-wrap:wrap}
-.logo{font:700 20px var(--serif);color:var(--primary);text-decoration:none}
-.nav{display:flex;flex-wrap:wrap;gap:var(--s3)}
-.nav a{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:500}
-.nav a:hover{color:var(--accent)}
-.nav a.dash{color:var(--accent)}
-.menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:var(--r);padding:6px 12px;font:500 14px var(--sans);color:var(--ink);cursor:pointer}
+/* Nav */
+.nav {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky; top: 0; z-index: 50;
+}
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 4rem; }
+.nav__brand {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem; font-weight: 600;
+  color: var(--color-primary); text-decoration: none; letter-spacing: -0.01em;
+}
+.nav__brand:hover { color: var(--color-primary); text-decoration: none; }
+.nav__brand .dot { color: var(--color-accent); }
+.nav__brand .role { color: var(--color-muted); font-family: var(--font-sans); font-size: 0.85rem; font-weight: 400; }
+.nav__links { display: flex; gap: 1.6rem; margin-left: auto; list-style: none; padding: 0; margin-top: 0; margin-bottom: 0; align-items: center; }
+.nav__links a { text-decoration: none; color: var(--color-ink); font-size: 0.92rem; font-weight: 500; }
+.nav__links a:hover { color: var(--color-accent); }
+.nav__hamburger { display: none; background: none; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0.5rem 0.75rem; cursor: pointer; font-family: var(--font-sans); font-size: 0.9rem; color: var(--color-ink); }
 
-/* type */
-.eyebrow{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 var(--s1)}
-h1{font:700 clamp(40px,6vw,60px)/1.08 var(--serif);letter-spacing:-.02em;color:var(--primary);margin:0 0 var(--s1)}
-h2{font:700 32px/1.2 var(--serif);letter-spacing:-.01em;color:var(--primary);margin:0}
-h3{font:600 18px/1.35 var(--serif);color:var(--ink);margin:0}
-.sub{color:var(--muted);margin:var(--s1) 0 0;max-width:40rem}
-.small{font-size:13px;color:var(--muted)}
-.meta{font:500 12px var(--mono);color:var(--muted);letter-spacing:.02em}
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0f2a4a 0%, #1a3d66 100%);
+  color: #fafaf7;
+  padding: 7rem 1.5rem 5.5rem;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(200, 92, 60, 0.10) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(200, 92, 60, 0.06) 0%, transparent 45%);
+  pointer-events: none;
+}
+.hero__content { position: relative; max-width: var(--container); margin: 0 auto; text-align: center; }
+.hero__avatar {
+  width: 120px; height: 120px; border-radius: 50%;
+  border: 3px solid var(--color-accent);
+  box-shadow: 0 0 30px rgba(200, 92, 60, 0.2);
+  margin: 0 auto 1.5rem;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1a3d66 0%, #0f2a4a 100%);
+  font-family: var(--font-serif);
+  font-size: 2.5rem; font-weight: 700; color: var(--color-accent);
+  letter-spacing: -0.02em;
+}
+.hero__badge {
+  display: inline-block; padding: 0.4rem 1.2rem;
+  background: rgba(200, 92, 60, 0.12); border: 1px solid rgba(200, 92, 60, 0.4);
+  border-radius: 50px; color: var(--color-accent);
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+.hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 1.5rem + 3vw, 3.6rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #fafaf7;
+  letter-spacing: -0.02em;
+}
+.hero__subtitle { font-size: 1.25rem; color: var(--color-accent); font-weight: 600; margin: 0 0 1rem; font-style: italic; font-family: var(--font-serif); }
+.hero__tagline { font-size: 1.05rem; color: #dfe6ef; max-width: 38rem; margin: 0 auto 1.1rem; line-height: 1.65; }
+.hero__facts { margin: 0 auto 1.35rem; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.35rem; color: #b5c1d1; font-size: 0.88rem; }
+.hero__facts li { display: inline-flex; align-items: center; }
+.hero__facts li:not(:last-child)::after { content: "·"; margin: 0 0.7rem; opacity: 0.8; }
+.hero__roles { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin: 0 auto 1.75rem; max-width: 46rem; }
+.hero__role {
+  padding: 0.28rem 0.75rem;
+  border: 1px solid rgba(250, 250, 247, 0.28);
+  border-radius: 50px;
+  color: #dfe6ef;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.hero__ctas { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; }
 
-/* hero */
-.hero{padding:var(--s6) 0 var(--s5)}
-.role{font:400 22px var(--serif);color:var(--accent);margin:0 0 var(--s2)}
-.lede{font-size:19px;color:var(--muted);max-width:38rem;margin:0 0 var(--s3)}
-.facts{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin:0 0 var(--s4);padding:0;list-style:none;color:var(--muted);font-size:14px}
-.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
-.actions{display:flex;flex-wrap:wrap;gap:var(--s1)}
-.btn{display:inline-block;font:600 14px var(--sans);padding:10px 18px;border-radius:var(--r);border:1px solid var(--border);background:var(--surface);color:var(--ink);text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
-.btn:hover{border-color:var(--primary);color:var(--primary)}
-.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
-.btn.primary:hover{background:var(--primary-hover);border-color:var(--primary-hover);color:#fff}
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.7rem 1.4rem; border-radius: var(--radius-md);
+  font-weight: 500; font-size: 0.95rem; text-decoration: none;
+  transition: background var(--transition), color var(--transition), border-color var(--transition), transform 0.05s ease;
+  border: 1px solid transparent; cursor: pointer; font-family: inherit;
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.btn--primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); color: #fff; text-decoration: none; }
+.btn--secondary { background: transparent; color: #fafaf7; border-color: rgba(250, 250, 247, 0.4); }
+.btn--secondary:hover { background: rgba(250, 250, 247, 0.08); color: #fff; text-decoration: none; }
 
-/* sections */
-section{padding:var(--s5) 0;border-top:1px solid var(--border);scroll-margin-top:72px}
-.head{margin-bottom:var(--s4)}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--s3);box-shadow:var(--shadow)}
-.grid{display:grid;gap:var(--s3);grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-.prose p{margin:0 0 var(--s2);max-width:46rem}
-.label{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:var(--s3) 0 var(--s1)}
+/* About */
+.about__text { font-size: 1.05rem; color: var(--color-muted); max-width: 46rem; margin: 0 auto 1.5rem; line-height: 1.8; text-align: center; }
+.about__text p { margin: 0 0 0.9rem; }
+.about__text p:last-child { margin-bottom: 0; }
+.frameworks { text-align: center; }
+.frameworks .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted); font-weight: 600; margin: 0 0 0.7rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; margin: 0; }
+.frameworks .chips { justify-content: center; }
+.chip, .tech-pill, .tool-pill {
+  padding: 0.2rem 0.65rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  color: var(--color-ink);
+}
 
-/* chips: one neutral style + one tag style */
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.chip{font-size:13px;line-height:1.4;padding:4px 10px;border-radius:999px;background:var(--surface-alt);color:var(--ink)}
-.tag{display:inline-block;font:600 11px var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:var(--r);background:var(--primary-soft);color:var(--primary)}
+/* Filters + project cards */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 2.5rem; }
+.filter-pill {
+  padding: 0.4rem 1rem; border: 1px solid var(--color-border); border-radius: 50px;
+  background: var(--color-surface); color: var(--color-muted);
+  font-size: 0.85rem; cursor: pointer; transition: all var(--transition);
+  font-family: inherit;
+}
+.filter-pill:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.filter-pill--active { background: var(--color-accent); border-color: var(--color-accent); color: #fff; font-weight: 600; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.project-card {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.project-card::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--color-accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform var(--transition);
+}
+.project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.project-card:hover::before { transform: scaleX(1); }
+.project-card__header { padding: 1.5rem 1.5rem 0.8rem; }
+.project-card__number {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px;
+  background: var(--color-primary-soft); color: var(--color-primary);
+  border-radius: var(--radius-md);
+  font-weight: 700; font-size: 0.85rem;
+  margin-bottom: 0.85rem;
+  font-family: var(--font-mono);
+}
+.project-card__metric {
+  font-family: var(--font-serif);
+  font-size: 1.05rem; font-weight: 600;
+  color: var(--color-accent);
+  letter-spacing: -0.005em;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+.project-card__title { font-size: 1.15rem; margin-bottom: 0.35rem; color: var(--color-primary); font-family: var(--font-serif); font-weight: 600; }
+.project-card__tagline { font-size: 0.92rem; color: var(--color-muted); line-height: 1.5; margin: 0; }
+.project-card__body { padding: 0 1.5rem 1.35rem; flex: 1; display: flex; flex-direction: column; }
+.project-card__categories { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.85rem 0 0.75rem; }
+.category-pill { padding: 0.2rem 0.65rem; border-radius: var(--radius-md); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; }
+.category-pill--data-governance { background: var(--cat-gov-bg); color: var(--cat-gov-fg); }
+.category-pill--data-quality { background: var(--cat-dq-bg); color: var(--cat-dq-fg); }
+.category-pill--ai-governance { background: var(--cat-ai-bg); color: var(--cat-ai-fg); }
+.category-pill--machine-learning { background: var(--cat-ml-bg); color: var(--cat-ml-fg); }
+.category-pill--genai-agents { background: var(--cat-gen-bg); color: var(--cat-gen-fg); }
+.project-card__tech { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.85rem; }
+.project-card__dataset {
+  display: flex; align-items: center; gap: 0.45rem;
+  font-size: 0.82rem; color: var(--color-muted); margin-top: auto;
+}
+.project-card__dataset svg { flex-shrink: 0; opacity: 0.6; }
 
-/* arsenal */
-.arsenal h3{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:var(--s2)}
+/* Skills */
+.arsenal { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1.25rem; align-items: start; }
+.tool-group { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.4rem; box-shadow: var(--shadow-sm); }
+.tool-group h3 { font-family: var(--font-serif); font-size: 1.05rem; color: var(--color-primary); margin: 0 0 0.75rem; }
 
-/* projects: one card pattern */
-.filters{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s3)}
-.filters .btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
-.projects{display:grid;gap:var(--s3);grid-template-columns:repeat(2,minmax(0,1fr))}
-.project{display:flex;flex-direction:column}
-.project[hidden]{display:none}
-.project .top-row{display:flex;align-items:center;justify-content:space-between;gap:var(--s1);margin-bottom:var(--s2)}
-.project p.blurb{color:var(--muted);margin:var(--s1) 0 0}
-.project figure{margin:var(--s3) 0 0;padding:var(--s2);background:var(--surface-alt);border-radius:var(--r)}
-.project figure img{max-height:420px;width:auto;margin:0 auto}
-.project figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:var(--s1)}
-.results{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-.results li{font-size:14px;padding-left:14px;position:relative}
-.results li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.prov{font-size:12px;color:var(--muted);margin:var(--s1) 0 0}
-.story-btn{margin-top:var(--s3);align-self:flex-start}
-.story{margin:var(--s3) 0 0;padding:var(--s2) 0 0 20px;border-top:1px solid var(--border);display:none}
-.story.open{display:block}
-.story li{margin-bottom:var(--s1);color:var(--muted);font-size:14px}
-.story strong{color:var(--ink);font-weight:600}
-.project .pbody{min-width:0}
-.project.has-image{grid-column:1/-1;flex-direction:row;gap:var(--s4);align-items:flex-start}
-.project.has-image .pbody{flex:1}
-.project.has-image figure{flex:0 0 300px;margin:0}
+/* Experience */
+.timeline { list-style: none; padding: 0; margin: 0 auto; max-width: 46rem; }
+.job { padding: 1.35rem 0; border-bottom: 1px solid var(--color-border); }
+.job:first-child { padding-top: 0; }
+.job:last-child { border-bottom: 0; padding-bottom: 0; }
+.job .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.job h3 { font-size: 1.1rem; }
+.job .org { color: var(--color-accent); font-weight: 600; font-size: 0.95rem; margin: 0.2rem 0 0.35rem; }
+.job .meta { color: var(--color-muted); font-size: 0.82rem; font-family: var(--font-mono); letter-spacing: 0.01em; }
+.job ul { margin: 0.2rem 0 0; padding-left: 1.15rem; color: var(--color-muted); font-size: 0.95rem; }
+.job li { margin: 0.2rem 0; }
 
-/* experience */
-.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--border);margin-left:6px}
-.job{position:relative;padding:0 0 var(--s3) var(--s4)}
-.job:last-child{padding-bottom:0}
-.job::before{content:"";position:absolute;left:-8px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
-.job .org{color:var(--accent);font-weight:600;font-size:15px;margin-top:2px}
-.job ul{margin:var(--s2) 0 0;padding-left:18px;color:var(--muted);font-size:15px}
-.job li{margin-bottom:4px}
-.job .row{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;align-items:baseline}
+/* Education */
+.edu-list { list-style: none; padding: 0; margin: 0 auto; max-width: 46rem; }
+.edu-list li { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.35rem 1.5rem; box-shadow: var(--shadow-sm); }
+.edu-list h3 { font-size: 1.1rem; margin-bottom: 0.35rem; }
+.edu-list .org { color: var(--color-accent); font-weight: 600; font-size: 0.95rem; }
+.edu-list .meta { color: var(--color-muted); font-size: 0.82rem; font-family: var(--font-mono); margin-top: 0.25rem; }
 
-footer{border-top:1px solid var(--border);padding:var(--s4) 0 var(--s5);display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2);font-size:14px;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3)}
-footer a{text-decoration:none;font-weight:500}
+/* Contact + footer */
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.5rem; max-width: 48rem; margin: 0 auto; }
+.contact-card {
+  display: flex; flex-direction: column; align-items: center; gap: 0.7rem;
+  padding: 1.8rem 1.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-ink); text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--color-accent); color: var(--color-ink); text-decoration: none; }
+.contact-card__icon {
+  display: flex; align-items: center; justify-content: center;
+  width: 50px; height: 50px;
+  border: 2px solid var(--color-accent); border-radius: 50%;
+  color: var(--color-accent);
+}
+.contact-card:hover .contact-card__icon { background: var(--color-accent); color: #fff; }
+.contact-card__label { font-family: var(--font-serif); font-weight: 600; font-size: 1rem; color: var(--color-primary); }
+.contact-card__value { font-size: 0.84rem; color: var(--color-muted); word-break: break-all; text-align: center; }
+.footer {
+  background: var(--color-primary);
+  color: #dfe6ef;
+  padding: 3rem 0 2rem;
+  font-size: 0.9rem;
+}
+.footer h4 { color: #fff; margin: 0 0 0.75rem; font-family: var(--font-serif); font-size: 1rem; }
+.footer a { color: #ffd7c5; text-decoration: none; }
+.footer a:hover { color: var(--color-accent); }
+.footer__top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; max-width: var(--container); margin: 0 auto; padding: 0 1.5rem; }
+.footer__top > div { flex: 1 1 220px; }
+.footer__top p { color: #b5c1d1; line-height: 1.6; margin: 0 0 0.4rem; }
+.footer__bottom {
+  margin-top: 2rem; padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: var(--container); margin-left: auto; margin-right: auto; padding-left: 1.5rem; padding-right: 1.5rem;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+  color: #b5c1d1; font-size: 0.84rem;
+}
 
-@media (max-width:760px){
-  :root{--s5:40px;--s6:48px}
-  .wrap{padding:0 20px}
-  .menu-btn{display:block}
-  .nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:var(--s1)}
-  .nav.open{display:flex}
-  .nav a{padding:10px 0;border-top:1px solid var(--border)}
-  .grid,.projects{grid-template-columns:1fr}
-  .project.has-image{flex-direction:column}
-  .project.has-image figure{flex:none;width:100%}
-  h2{font-size:26px}
-  .card{padding:20px}
-  .job{padding-left:var(--s3)}
-  footer{flex-direction:column}
+@media (max-width: 1024px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .nav__links {
+    display: none;
+    position: absolute; top: 4rem; left: 0; right: 0;
+    background: var(--color-surface); border-bottom: 1px solid var(--color-border);
+    flex-direction: column; padding: 1.5rem; margin: 0; gap: 0.8rem;
+    box-shadow: var(--shadow-md);
+    align-items: flex-start;
+  }
+  .nav__links--open { display: flex; }
+  .nav__hamburger { display: inline-flex; }
+  .nav { position: sticky; }
+  .nav__inner { position: relative; }
+}
+@media (max-width: 640px) {
+  .section { padding: 3.5rem 0; }
+  .hero { padding: 5rem 1.5rem 4rem; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch; margin-left: -1.5rem; padding-left: 1.5rem; }
+  .filter-pill { white-space: nowrap; flex-shrink: 0; }
+  .footer__top > div { flex-basis: 100%; }
+  .job .row { flex-direction: column; gap: 0.15rem; }
 }
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="/">Nikunj Desai</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
-    </nav>
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="#hero" class="nav__brand">Nikunj Desai<span class="dot">.</span> <span class="role">governance portfolio</span></a>
+    <button class="nav__hamburger" id="navHamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
-</header>
+</nav>
 
-<main class="wrap">
-  <div class="hero">
-    <p class="eyebrow">Governance portfolio</p>
-    <h1>Nikunj Desai</h1>
-    <p class="role">Data &amp; AI Governance</p>
-    <p class="lede">Building the foundation for trusted AI: governed data, clear accountability, and AI that reaches production responsibly.</p>
-    <ul class="facts"><li>New York</li><li>Founder, Before the Prompt</li><li>Host, Governing Intelligence</li></ul>
-    <div class="actions">
-      <a class="btn primary" href="#projects">View projects</a>
-      <a class="btn" href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a>
-      <a class="btn" href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a>
-      <a class="btn" href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a>
+<section class="hero" id="hero">
+  <div class="hero__content">
+    <div class="hero__avatar" aria-hidden="true">ND</div>
+    <span class="hero__badge">Governance Portfolio</span>
+    <h1 class="hero__title">Nikunj Desai</h1>
+    <p class="hero__subtitle">Data Quality, Data Governance &amp; AI Assurance</p>
+    <p class="hero__tagline">I design the quality controls, lineage, policy and AI-risk practices that make data trustworthy and keep AI use accountable.</p>
+    <ul class="hero__facts">
+      <li>New York</li>
+      <li>Founder, Before the Prompt</li>
+      <li>Host, Governing Intelligence</li>
+    </ul>
+    <div class="hero__roles" aria-label="Expertise areas">
+      <span class="hero__role">Data Quality &amp; AI Assurance</span>
+      <span class="hero__role">Data &amp; AI policy</span>
+      <span class="hero__role">Data Quality &amp; Reporting</span>
+      <span class="hero__role">GenAI risk and compliance</span>
+      <span class="hero__role">Markets &amp; reference data</span>
+      <span class="hero__role">Data governance platforms</span>
+      <span class="hero__role">GRC &amp; remediation</span>
+    </div>
+    <div class="hero__ctas">
+      <a href="#projects" class="btn btn--primary">View projects</a>
+      <a href="https://www.linkedin.com/in/desainikunj/" class="btn btn--secondary" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://beforetheprompt.org" class="btn btn--secondary" target="_blank" rel="noreferrer">beforetheprompt.org</a>
     </div>
   </div>
+</section>
 
-  <section id="about">
-    <div class="head"><p class="eyebrow">01</p><h2>About me</h2></div>
-    <div class="grid">
-      <div class="prose">
-        <p>I work on the part of AI that decides whether it ever reaches production: trusted data, clear ownership, and governance that holds up under scrutiny. My career began in regulatory reporting and reference data at Goldman Sachs and Morgan Stanley, moved into data risk and data quality at UBS, and led to data and AI strategy at Marsh McLennan.</p>
-        <p>In January 2026 I founded Before the Prompt, a research and community platform for Data and AI leaders, home to the Governing Intelligence podcast, an invite-only CDO roundtable, and the Enterprise AI Signals briefing. I also write for CDO Magazine.</p>
-        <p>From May to November 2026 I completed a postgraduate program in AI and machine learning at the University of Texas, so I can govern these systems with a builder's understanding of how they work.</p>
+<main>
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">About</span>
+        <h2>About me</h2>
       </div>
-      <div class="card">
-        <h3>Frameworks I have authored</h3>
-        <ul class="chips" style="margin-top:16px"><li class="chip">BRIDGE</li><li class="chip">Pilot Purgatory</li><li class="chip">Adaptability Intelligence</li><li class="chip">Term Harvest</li><li class="chip">Process Debt</li></ul>
+      <div class="about__text">
+        <p>I work on data quality, data governance and AI assurance: the controls, standards and risk decisions that make data trustworthy and keep AI use accountable.</p>
+        <p>My career began in regulatory reporting and reference data at Goldman Sachs and Morgan Stanley, moved into data risk and data quality at UBS, and led to data and AI strategy at Marsh McLennan.</p>
+        <p>In January 2026 I founded Before the Prompt, home to the Governing Intelligence podcast, and I write for <a href="https://www.cdomagazine.tech/opinion-analysis/how-adaptability-intelligence-helps-your-workforce-adopt-ai-for-greater-impact" target="_blank" rel="noreferrer">CDO Magazine</a>.</p>
+      </div>
+      <div class="frameworks">
+        <p class="label">Frameworks I have authored</p>
+        <ul class="chips">
+          <li class="chip">BRIDGE</li>
+          <li class="chip">Pilot Purgatory</li>
+          <li class="chip">Adaptability Intelligence</li>
+          <li class="chip">Term Harvest</li>
+          <li class="chip">Process Debt</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="head"><p class="eyebrow">02</p><h2>Technical arsenal</h2><p class="sub">The core skills I rely on, grouped by area.</p></div>
-    <div class="grid arsenal">
-      <div class="card"><h3>Governance</h3><ul class="chips"><li class="chip">Data governance</li><li class="chip">AI governance</li><li class="chip">Data quality</li><li class="chip">Lineage and metadata</li><li class="chip">Critical data elements</li><li class="chip">Data classification</li><li class="chip">BCBS 239</li><li class="chip">NIST AI RMF</li><li class="chip">Model risk (SR 11-7)</li><li class="chip">GDPR · CCPA</li></ul></div>
-      <div class="card"><h3>AI / ML</h3><ul class="chips"><li class="chip">Gradient Boosting · XGBoost</li><li class="chip">Neural networks</li><li class="chip">RAG and vector search</li><li class="chip">LLM evaluation</li><li class="chip">Prompt optimization</li><li class="chip">Multi-agent systems</li><li class="chip">Responsible AI guardrails</li></ul></div>
-      <div class="card"><h3>Tools</h3><ul class="chips"><li class="chip">Python</li><li class="chip">scikit-learn</li><li class="chip">SQL</li><li class="chip">Databricks</li><li class="chip">Informatica CDGC</li><li class="chip">Alteryx</li><li class="chip">Tableau</li><li class="chip">LangChain · LangGraph</li><li class="chip">Docker · Flask · Streamlit</li></ul></div>
-      <div class="card"><h3>Certifications</h3><ul class="chips"><li class="chip">Alteryx Designer Core</li><li class="chip">CISI Investment Banking Operations Professional</li><li class="chip">Data Governance Change Management, ANCHOR Your Change (Feb 2026)</li></ul></div>
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Thirteen projects</span>
+        <h2>Projects</h2>
+        <p class="sub">Four Marsh McLennan case studies, five independent governance concepts, and four applied builds.</p>
+      </div>
+      <p class="section__note">Independent concepts are showcase projects on public data and public regulations. They are not employer work, and no results are claimed.</p>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-pill filter-pill--active" type="button" data-filter="all">All</button>
+        <button class="filter-pill" type="button" data-filter="case-study">Case studies</button>
+        <button class="filter-pill" type="button" data-filter="concept">Independent concepts</button>
+        <button class="filter-pill" type="button" data-filter="data-governance">Data Governance</button>
+        <button class="filter-pill" type="button" data-filter="data-quality">Data Quality</button>
+        <button class="filter-pill" type="button" data-filter="ai-governance">AI Governance</button>
+        <button class="filter-pill" type="button" data-filter="machine-learning">Machine Learning</button>
+        <button class="filter-pill" type="button" data-filter="genai-agents">GenAI &amp; Agents</button>
+      </div>
+      <div class="projects-grid" id="project-list"></div>
     </div>
   </section>
 
-  <section id="projects">
-    <div class="head"><p class="eyebrow">03</p><h2>Featured projects</h2><p class="sub">Applied AI and ML work, with the skills each project built. All result figures are provisional while numbers are being confirmed.</p></div>
-    <div class="filters" id="filters"></div>
-    <div class="projects" id="project-list"></div>
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Capabilities</span>
+        <h2>Technical arsenal</h2>
+      </div>
+      <div class="arsenal">
+        <div class="tool-group">
+          <h3>Governance</h3>
+          <ul class="chips">
+            <li class="chip">Data governance operating model</li>
+            <li class="chip">Data owners and stewards</li>
+            <li class="chip">Business glossary and data dictionary</li>
+            <li class="chip">Critical data elements</li>
+            <li class="chip">Data classification</li>
+            <li class="chip">Lineage and metadata</li>
+            <li class="chip">AI usage governance</li>
+            <li class="chip">NIST AI RMF</li>
+            <li class="chip">EU AI Act awareness</li>
+            <li class="chip">Model risk (SR 11-7)</li>
+            <li class="chip">BCBS 239</li>
+            <li class="chip">GDPR · CCPA</li>
+            <li class="chip">Reference data</li>
+            <li class="chip">Corporate actions</li>
+            <li class="chip">Regulatory reporting (EMIR, UK FATCA)</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <h3>Data Quality</h3>
+          <ul class="chips">
+            <li class="chip">Data quality controls</li>
+            <li class="chip">Quality remediation</li>
+            <li class="chip">Exception reporting</li>
+            <li class="chip">MI reporting and KPIs</li>
+            <li class="chip">QC and validation</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <h3>AI/ML</h3>
+          <ul class="chips">
+            <li class="chip">Python</li>
+            <li class="chip">scikit-learn</li>
+            <li class="chip">Gradient Boosting · XGBoost</li>
+            <li class="chip">RAG and vector search</li>
+            <li class="chip">LLM evaluation</li>
+            <li class="chip">LangChain · LangGraph</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li class="chip">Informatica CDGC</li>
+            <li class="chip">Databricks</li>
+            <li class="chip">Alteryx</li>
+            <li class="chip">Tableau</li>
+            <li class="chip">SQL</li>
+            <li class="chip">Docker</li>
+            <li class="chip">Flask</li>
+            <li class="chip">Streamlit</li>
+          </ul>
+        </div>
+        <div class="tool-group">
+          <h3>Certifications</h3>
+          <ul class="chips">
+            <li class="chip">Alteryx Designer Core</li>
+            <li class="chip">Tableau</li>
+            <li class="chip">CISI Investment Banking Operations Professional</li>
+            <li class="chip">Data Governance Change Management, ANCHOR Your Change (Feb 2026)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section id="experience">
-    <div class="head"><p class="eyebrow">04</p><h2>Work experience</h2></div>
-    <ol class="timeline">
-      <li class="job"><div class="card"><div class="row"><h3>Founder</h3><span class="meta">Jan 2026 – Present · New York</span></div><div class="org">Before the Prompt</div><ul><li>Research and community platform for Data and AI leaders, on trusted data, AI governance and responsible execution.</li><li>Hosts the Governing Intelligence podcast, an invite-only CDO roundtable, and the Enterprise AI Signals briefing.</li><li>Authored the BRIDGE, Pilot Purgatory, Adaptability Intelligence, Term Harvest and Process Debt frameworks.</li><li>Contributing writer at CDO Magazine.</li></ul></div></li>
-      <li class="job"><div class="card"><div class="row"><h3>Vice President, Data &amp; AI Strategy</h3><span class="meta">2022 – Oct 2025</span></div><div class="org">Marsh McLennan</div><ul><li>Led enterprise data governance and AI strategy, including frameworks for semantic governance, data quality measurement and AI readiness.</li><li>Set up AI usage governance controls aligned to firm risk and compliance policy.</li><li>Standardized 400+ data terms into 80 enterprise definitions.</li></ul></div></li>
-      <li class="job"><div class="card"><div class="row"><h3>Associate, Data Risk &amp; Data Quality</h3><span class="meta">2017 – 2022</span></div><div class="org">UBS</div><ul><li>Built and ran the data quality function, with automated monitoring in Alteryx.</li><li>Reconciliation and exception reporting across 20,000+ controls aligned to BCBS 239.</li></ul></div></li>
-      <li class="job"><div class="card"><div class="row"><h3>Reference Data Analyst</h3><span class="meta">2015 – 2017</span></div><div class="org">Morgan Stanley</div><ul><li>Managed reference data for equities, listed derivatives and corporate actions, and took part in data incident review.</li></ul></div></li>
-      <li class="job"><div class="card"><div class="row"><h3>Regulatory Reporting Analyst</h3><span class="meta">2013 – 2015</span></div><div class="org">Goldman Sachs</div><ul><li>Delivered EMIR, UK FATCA and derivative regulatory reporting across EMEA jurisdictions.</li></ul></div></li>
-    </ol>
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Background</span>
+        <h2>Work experience</h2>
+      </div>
+      <ol class="timeline">
+        <li class="job">
+          <div class="row"><h3>Founder</h3><span class="meta">Jan 2026 – Present · New York</span></div>
+          <div class="org">Before the Prompt</div>
+          <ul>
+            <li>Research and community platform for Data and AI leaders, on trusted data, AI governance and responsible execution.</li>
+            <li>Hosts the Governing Intelligence podcast, an invite-only CDO roundtable, and the Enterprise AI Signals briefing.</li>
+            <li>Authored the BRIDGE, Pilot Purgatory, Adaptability Intelligence, Term Harvest and Process Debt frameworks. Contributing writer at CDO Magazine.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <div class="row"><h3>Vice President, Data &amp; AI Strategy</h3><span class="meta">2022 – Oct 2025</span></div>
+          <div class="org">Marsh McLennan</div>
+          <ul>
+            <li>Led enterprise data governance and AI strategy, including frameworks for semantic governance, data quality measurement and AI readiness.</li>
+            <li>Set up AI usage governance controls aligned to firm risk and compliance policy.</li>
+            <li>Standardized 400+ data terms into 80 enterprise definitions.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <div class="row"><h3>Associate, Data Risk &amp; Data Quality</h3><span class="meta">2017 – 2022</span></div>
+          <div class="org">UBS</div>
+          <ul>
+            <li>Built and ran the data quality function, with automated monitoring in Alteryx.</li>
+            <li>Reconciliation and exception reporting across 20,000+ controls aligned to BCBS 239.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <div class="row"><h3>Reference Data Analyst</h3><span class="meta">2015 – 2017</span></div>
+          <div class="org">Morgan Stanley</div>
+          <ul>
+            <li>Managed reference data for equities, listed derivatives and corporate actions, and took part in data incident review.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <div class="row"><h3>Regulatory Reporting Analyst</h3><span class="meta">2013 – 2015</span></div>
+          <div class="org">Goldman Sachs</div>
+          <ul>
+            <li>Delivered EMIR, UK FATCA and derivative regulatory reporting across EMEA jurisdictions.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
   </section>
 
-  <section id="education">
-    <div class="head"><p class="eyebrow">05</p><h2>Education</h2></div>
-    <div class="grid"><div class="card"><h3>Postgraduate Program in AI and Machine Learning: Business Applications</h3><div class="org" style="color:var(--accent);font-weight:600;font-size:15px;margin-top:6px">University of Texas at Austin, with Great Learning</div><p class="meta" style="margin:6px 0 0">May 2026 – Nov 2026</p></div></div>
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Education</span>
+        <h2>Education</h2>
+      </div>
+      <ul class="edu-list">
+        <li>
+          <h3>Postgraduate Program in AI and Machine Learning: Business Applications</h3>
+          <div class="org">University of Texas at Austin, with Great Learning</div>
+          <div class="meta">May 2026 – Nov 2026</div>
+        </li>
+      </ul>
+    </div>
   </section>
 
-  <footer>
-    <span>© 2026 Nikunj Desai · Governance portfolio</span>
-    <nav><a href="/">Home</a><a href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a><a href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a></nav>
-  </footer>
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <a href="https://www.linkedin.com/in/desainikunj/" class="contact-card" target="_blank" rel="noreferrer">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43c-1.14 0-2.06-.93-2.06-2.07a2.06 2.06 0 1 1 4.13 0c0 1.14-.93 2.07-2.07 2.07zm1.78 13.02H3.55V9h3.57v11.45z"/></svg>
+          </div>
+          <span class="contact-card__label">LinkedIn</span>
+          <span class="contact-card__value">linkedin.com/in/desainikunj</span>
+        </a>
+        <a href="https://www.youtube.com/@governing-intelligence" class="contact-card" target="_blank" rel="noreferrer">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"/></svg>
+          </div>
+          <span class="contact-card__label">YouTube</span>
+          <span class="contact-card__value">Governing Intelligence</span>
+        </a>
+        <a href="https://beforetheprompt.org" class="contact-card" target="_blank" rel="noreferrer">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20"/><path d="M12 2a15 15 0 0 0 0 20"/></svg>
+          </div>
+          <span class="contact-card__label">Before the Prompt</span>
+          <span class="contact-card__value">beforetheprompt.org</span>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
 
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <h4>Nikunj Desai<span style="color: var(--color-accent);">.</span></h4>
+      <p>Data quality, data governance and AI assurance.</p>
+      <p><strong style="color:#fff;">New York</strong></p>
+    </div>
+    <div>
+      <h4>Portfolio</h4>
+      <p><a href="#projects">Projects</a></p>
+      <p><a href="#skills">Skills</a></p>
+      <p><a href="#experience">Experience</a></p>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <p><a href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a></p>
+      <p><a href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a></p>
+      <p><a href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Nikunj Desai · Governance portfolio</span>
+  </div>
+</footer>
+
 <script>
-/* ===== Projects: add a new project by appending one object here. =====
-   Fields: id, category, title, date (optional), blurb, skills[], results[] (provisional),
-   image {src, alt, caption} (optional), story [[title, detail], ...] (optional). */
+/* ===== Projects: add a new project by appending one object here.
+   Fields: id, category, categories[], title, label, source, tagline, skills[]. */
 var PROJECTS = [
-  { id:"superkart", category:"Machine Learning", title:"SuperKart Sales Forecasting", date:"Dec 2026",
-    blurb:"A model that forecasts revenue for each product-store record from product and store attributes, so a supermarket and food-mart chain can plan inventory and regional sales. Tuned with cross-validation, then packaged as a Flask API and Streamlit app in Docker.",
-    skills:["Gradient Boosting regression","Feature engineering","Cross-validated grid search","Model evaluation (RMSE, MAE, MAPE)","Flask API","Streamlit","Docker","GitHub","Python","scikit-learn","joblib"],
-    results:["Test RMSE 299.89, 6.2% lower after tuning","MAE 129.23 (from 151.88)","MAPE 5.72% (from 6.53%)"],
-    image:{src:"assets/superkart-diagram.png",alt:"Flow diagram of the SuperKart forecasting approach: prepare data, split, baseline, cross-validated tuning, select best configuration, check held-out errors, then recommended next steps.",caption:"Approach diagram"},
-    story:[["Prepare the data","Product and store attributes in, revenue per product-store record out. Numeric features kept, categories encoded."],["Hold back unseen records","A 70/30 train and test split (provisional); settings tuned on the training side only."],["Baseline, then search","Gradient Boosting baseline, then a 3-fold cross-validated grid search over tree count, depth, subsample and max_features, picked on validation R²."],["Check held-out errors","Refit the best configuration (50 trees, depth 5, subsample 0.8, max_features 1.0, all provisional) and compare RMSE, MAE and MAPE."],["Next steps","Validate on future periods and by outlet and category, and confirm the API serves the tuned model."]] },
-  { id:"wind", category:"Machine Learning", title:"Wind Turbine Failure Detection",
-    blurb:"An early-warning model that flags gearbox and bearing faults from turbine sensor readings, where faults are rare. Positioned as a review filter for engineers rather than an automatic shutdown.",
-    skills:["Imbalanced classification","Decision Tree","Random Forest","Gradient Boosting","XGBoost","Neural network","Recall-first model selection","Time-based validation","RandomizedSearchCV","Python","scikit-learn"],
-    results:["97.8% of faults caught on test data (recall)","Precision 0.534"] },
-  { id:"rag", category:"GenAI & Agents", title:"Grounded Financial RAG", date:"Aug 2026",
-    blurb:"An assistant that answers broker-style questions from financial news, prices and regulatory filings, with each answer grounded in the source documents.",
-    skills:["Retrieval-augmented generation","Document chunking","Vector search (ChromaDB)","LLM evaluation (LLM-as-judge)","Prompt optimization","LangChain","DeepEval","OpenAI API"],
-    results:["Faithfulness 0.773 to 0.937","Completeness 0.757 to 0.862","Trade-off: relevance 0.685 to 0.595"] },
-  { id:"agents", category:"GenAI & Agents", title:"Last-Mile Delivery Exception Handling", date:"Oct 2026",
-    blurb:"A proof of concept in which AI agents review delivery problems, recommend a policy-compliant fix, escalate when needed, and draft the customer message.",
-    skills:["Multi-agent orchestration (LangGraph)","Agent and critic review loops","Tool calling","Policy lookup with citations","Responsible AI guardrails","Prompt-injection checks","Human escalation rules","Python","SQLite"],
-    results:["80% task completion across 10 test scenarios","100% tool-call accuracy"] }
+  { id:"dg-operating-model", category:"Data Governance", categories:["case-study","data-governance"],
+    title:"Enterprise Data Governance Operating Model",
+    label:"Marsh McLennan case study", source:"Marsh McLennan · 2022–Oct 2025",
+    tagline:"Designed the operating model that set out who owns data, who stewards it, and how changes, quality, lineage, and protection are handled.",
+    skills:["Data governance operating model","Data owners and stewards","Critical data elements","Informatica CDGC","Databricks"] },
+  { id:"dg-council", category:"Data Governance", categories:["case-study","data-governance"],
+    title:"Cross-Functional Data Governance Council",
+    label:"Marsh McLennan case study", source:"Marsh McLennan · 2022–Oct 2025",
+    tagline:"Set up a standing council of business, analytics, architecture, and operations leaders to approve dictionary changes and keep a shared vocabulary.",
+    skills:["Data governance council","Business glossary","Change control","Stakeholder alignment"] },
+  { id:"dg-glossary", category:"Data Governance", categories:["case-study","data-governance"],
+    title:"Enterprise Glossary and Data Dictionary",
+    label:"Marsh McLennan case study", source:"Marsh McLennan · 2022–Oct 2025",
+    tagline:"Replaced scattered terms with a governed glossary and dictionary that capture and consumption applications could share.",
+    skills:["Business glossary","Data dictionary","Semantic standardization","Informatica CDGC","Databricks"] },
+  { id:"dq-lineage-quality", category:"Data Quality", categories:["case-study","data-quality"],
+    title:"Data Lineage and Data Quality Controls",
+    label:"Marsh McLennan case study", source:"Marsh McLennan · 2022–Oct 2025",
+    tagline:"Documented source-to-consumption lineage for critical data and attached quality rules so issues could be traced and fixed at the source.",
+    skills:["Data lineage","Data quality rules","Critical data elements","Informatica CDGC","Databricks"] },
+  { id:"lab-01", category:"AI Governance", categories:["concept","ai-governance"],
+    title:"Purgatory Check",
+    label:"Independent concept", source:"Independent concept",
+    tagline:"A short diagnostic that shows why an AI pilot is stuck before the prompt, and which governance work to do next.",
+    skills:["Assessment design","Scoring rubrics","Python","Streamlit","Pilot Purgatory"] },
+  { id:"lab-03", category:"Data Quality", categories:["concept","data-quality"],
+    title:"Contract Keeper",
+    label:"Independent concept", source:"Independent concept",
+    tagline:"Data contracts and automated quality checks on an open dataset, with a named owner and an escalation path when a contract is broken.",
+    skills:["Data contracts","Great Expectations / Soda Core","Data quality rules","dbt","SQL"] },
+  { id:"lab-05", category:"AI Governance", categories:["concept","ai-governance"],
+    title:"Risk Ledger",
+    label:"Independent concept", source:"Independent concept",
+    tagline:"An AI use-case risk register that sorts each use case into an EU AI Act tier and maps its controls to the NIST AI RMF.",
+    skills:["EU AI Act","NIST AI RMF","Risk tiering","Model risk","Python"] },
+  { id:"lab-06", category:"AI Governance", categories:["concept","ai-governance"],
+    title:"Agent Gatekeeper",
+    label:"Independent concept", source:"Independent concept",
+    tagline:"A policy-as-code approval flow that decides what an AI agent or RAG assistant may read, call or do, with a human approving sensitive actions.",
+    skills:["Policy as code","Open Policy Agent","Agent guardrails","Human-in-the-loop","LangGraph"] },
+  { id:"lab-07", category:"Data Quality", categories:["concept","data-quality"],
+    title:"Assurance Board",
+    label:"Independent concept", source:"Independent concept",
+    tagline:"A governance KPI dashboard that brings quality scores, lineage coverage, open remediations and AI-risk reviews into one executive view.",
+    skills:["Governance KPIs","Data quality reporting","Exception reporting","Tableau","Streamlit"] },
+  { id:"superkart", category:"Machine Learning", categories:["machine-learning"],
+    title:"SuperKart Sales Forecasting",
+    label:"Independent project", source:"Dec 2026",
+    tagline:"A model that forecasts revenue for each product-store record from product and store attributes, so a supermarket and food-mart chain can plan inventory and regional sales.",
+    skills:["Gradient Boosting","Feature engineering","Flask","Streamlit","Docker","Python"] },
+  { id:"wind", category:"Machine Learning", categories:["machine-learning"],
+    title:"Wind Turbine Failure Detection",
+    label:"Independent project", source:"Independent project",
+    tagline:"An early-warning model that flags gearbox and bearing faults from turbine sensor readings, where faults are rare.",
+    skills:["Imbalanced classification","XGBoost","Random Forest","Recall-first selection","Python"] },
+  { id:"rag", category:"GenAI & Agents", categories:["genai-agents"],
+    title:"Grounded Financial RAG",
+    label:"Independent project", source:"Aug 2026",
+    tagline:"An assistant that answers broker-style questions from financial news, prices and regulatory filings, with each answer grounded in the source documents.",
+    skills:["RAG","Vector search (ChromaDB)","LLM evaluation","LangChain","Prompt optimization"] },
+  { id:"agents", category:"GenAI & Agents", categories:["genai-agents"],
+    title:"Last-Mile Delivery Exception Handling",
+    label:"Independent project", source:"Oct 2026",
+    tagline:"A proof of concept in which AI agents review delivery problems, recommend a policy-compliant fix, escalate when needed, and draft the customer message.",
+    skills:["Multi-agent orchestration","LangGraph","Policy lookup","Responsible AI guardrails","Human escalation"] }
 ];
 
 (function(){
-  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
-  var list=document.getElementById("project-list");
-  PROJECTS.forEach(function(p){
-    var card=el("article","card project"); card.dataset.category=p.category; var c=el("div","pbody"); card.appendChild(c);
-    var top=el("div","top-row"); top.appendChild(el("span","tag",p.category)); if(p.date) top.appendChild(el("span","meta",p.date)); c.appendChild(top);
-    c.appendChild(el("h3",null,p.title));
-    c.appendChild(el("p","blurb",p.blurb));
-    c.appendChild(el("p","label","Skills learned"));
-    var ul=el("ul","chips"); p.skills.forEach(function(s){ ul.appendChild(el("li","chip",s)); }); c.appendChild(ul);
-    if(p.results&&p.results.length){
-      c.appendChild(el("p","label","Results"));
-      var r=el("ul","results"); p.results.forEach(function(s){ r.appendChild(el("li",null,s)); }); c.appendChild(r);
-      c.appendChild(el("p","prov","Provisional: numbers being confirmed."));
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  var icon = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>';
+  var catClass = {
+    "Data Governance": "category-pill category-pill--data-governance",
+    "Data Quality": "category-pill category-pill--data-quality",
+    "AI Governance": "category-pill category-pill--ai-governance",
+    "Machine Learning": "category-pill category-pill--machine-learning",
+    "GenAI & Agents": "category-pill category-pill--genai-agents"
+  };
+  var list = document.getElementById("project-list");
+  PROJECTS.forEach(function(p, i){
+    var card = el("article", "project-card");
+    card.id = p.id;
+    card.dataset.categories = p.categories.join(" ");
+    var head = el("div", "project-card__header");
+    head.appendChild(el("span", "project-card__number", String(i + 1).padStart(2, "0")));
+    head.appendChild(el("div", "project-card__metric", p.label));
+    head.appendChild(el("h3", "project-card__title", p.title));
+    head.appendChild(el("p", "project-card__tagline", p.tagline));
+    var body = el("div", "project-card__body");
+    var cats = el("div", "project-card__categories");
+    cats.appendChild(el("span", catClass[p.category] || "category-pill", p.category));
+    body.appendChild(cats);
+    var tech = el("div", "project-card__tech");
+    p.skills.forEach(function(s){ tech.appendChild(el("span", "tech-pill", s)); });
+    body.appendChild(tech);
+    if (p.source && p.source !== p.label) {
+      var src = el("div", "project-card__dataset");
+      src.innerHTML = icon;
+      src.appendChild(el("span", null, p.source));
+      body.appendChild(src);
     }
-    if(p.image){ card.classList.add("has-image"); var f=el("figure"); var i=document.createElement("img"); i.src=p.image.src; i.alt=p.image.alt; f.appendChild(i); if(p.image.caption) f.appendChild(el("figcaption",null,p.image.caption)); card.appendChild(f); }
-    if(p.story){
-      var b=el("button","btn story-btn","Project story"); b.type="button";
-      var ol=el("ol","story"); p.story.forEach(function(s){ var li=el("li"); li.appendChild(el("strong",null,s[0]+". ")); li.appendChild(document.createTextNode(s[1])); ol.appendChild(li); });
-      b.addEventListener("click",function(){ var o=ol.classList.toggle("open"); b.textContent=o?"Hide project story":"Project story"; });
-      c.appendChild(b); c.appendChild(ol);
-    }
+    card.appendChild(head);
+    card.appendChild(body);
     list.appendChild(card);
   });
-  var cats=["All"]; PROJECTS.forEach(function(p){ if(cats.indexOf(p.category)<0) cats.push(p.category); });
-  var fw=document.getElementById("filters");
-  cats.forEach(function(cat,idx){
-    var b=el("button","btn",cat); b.type="button"; b.setAttribute("aria-pressed",idx===0?"true":"false");
-    b.addEventListener("click",function(){
-      fw.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
-      list.querySelectorAll(".project").forEach(function(card){ card.hidden=!(cat==="All"||card.dataset.category===cat); });
+
+  var bar = document.getElementById("filterBar");
+  bar.addEventListener("click", function(ev){
+    var btn = ev.target.closest(".filter-pill");
+    if (!btn) return;
+    bar.querySelectorAll(".filter-pill").forEach(function(b){ b.classList.toggle("filter-pill--active", b === btn); });
+    var f = btn.dataset.filter;
+    list.querySelectorAll(".project-card").forEach(function(c){
+      c.hidden = !(f === "all" || (" " + c.dataset.categories + " ").indexOf(" " + f + " ") !== -1);
     });
-    fw.appendChild(b);
   });
-  var mb=document.querySelector(".menu-btn"), nav=document.getElementById("nav");
-  mb.addEventListener("click",function(){ var o=nav.classList.toggle("open"); mb.setAttribute("aria-expanded",o); mb.textContent=o?"Close":"Menu"; });
-  nav.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ nav.classList.remove("open"); mb.textContent="Menu"; mb.setAttribute("aria-expanded","false"); }); });
+
+  var ham = document.getElementById("navHamburger");
+  var links = document.getElementById("navLinks");
+  ham.addEventListener("click", function(){
+    var open = links.classList.toggle("nav__links--open");
+    ham.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  links.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      links.classList.remove("nav__links--open");
+      ham.setAttribute("aria-expanded", "false");
+    });
+  });
 })();
 </script>
 </body>
 </html>
+
