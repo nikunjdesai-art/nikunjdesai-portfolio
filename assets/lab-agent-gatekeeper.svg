@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t d">
+  <title id="t">Agent Gatekeeper</title>
+  <desc id="d">An agent or RAG assistant sends a request to a policy check that reads the risk tier and approved sources. The request is allowed, sent to a human, or denied, and every decision is logged.</desc>
+  <rect width="720" height="450" fill="#fafaf7"/>
+  <style>
+    .box{fill:#fff;stroke:#0f2a4a;stroke-width:2}
+    .soft{fill:#e3e8ef;stroke:#0f2a4a;stroke-width:2}
+    .acc{fill:#f4e4dd;stroke:#c85c3c;stroke-width:2}
+    .dash{fill:#fafaf7;stroke:#c85c3c;stroke-width:2;stroke-dasharray:7 5}
+    .l{font:700 24px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .m{font:700 20px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .s{font:500 19px Inter,"Helvetica Neue",Arial,sans-serif;fill:#555}
+    .a{stroke:#0f2a4a;stroke-width:2;fill:none;marker-end:url(#ar)}
+    .p{stroke:#c85c3c;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/></marker></defs>
+
+  <rect class="box" x="226" y="12" width="120" height="52" rx="10"/><text class="m" x="286" y="45" text-anchor="middle">Risk tier</text>
+  <rect class="box" x="360" y="12" width="196" height="52" rx="10"/><text class="m" x="458" y="45" text-anchor="middle">Approved sources</text>
+  <line class="a" x1="286" y1="64" x2="286" y2="108"/><line class="a" x1="458" y1="64" x2="458" y2="108"/>
+  <rect class="soft" x="12" y="150" width="176" height="100" rx="10"/><text class="m" x="100" y="196" text-anchor="middle">Agent or</text><text class="m" x="100" y="222" text-anchor="middle">RAG assistant</text>
+  <line class="a" x1="188" y1="200" x2="226" y2="200"/>
+  <rect class="acc" x="226" y="110" width="280" height="180" rx="12"/><text class="l" x="366" y="190" text-anchor="middle">Policy check</text><text class="s" x="366" y="222" text-anchor="middle">rules written as code</text>
+  <line class="a" x1="506" y1="160" x2="546" y2="140"/><line class="a" x1="506" y1="200" x2="546" y2="212"/><line class="a" x1="506" y1="240" x2="546" y2="284"/>
+  <rect class="box" x="548" y="112" width="160" height="56" rx="10"/><text class="m" x="628" y="147" text-anchor="middle">Allow</text>
+  <rect class="soft" x="548" y="184" width="160" height="56" rx="10"/><text class="m" x="628" y="219" text-anchor="middle">Ask a human</text>
+  <rect class="box" x="548" y="256" width="160" height="56" rx="10"/><text class="m" x="628" y="291" text-anchor="middle">Deny</text>
+  <line class="a" x1="366" y1="290" x2="366" y2="334"/>
+  <rect class="box" x="226" y="334" width="280" height="56" rx="10"/><text class="l" x="366" y="370" text-anchor="middle">Audit log</text>
+  <text class="s" x="366" y="426" text-anchor="middle">Every decision is recorded</text>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t d">
+  <title id="t">Lineage Atlas</title>
+  <desc id="d">A public dataset flows through contract checks and dbt models to a dashboard. A catalog layer holds glossary terms, owners, tags and test results.</desc>
+  <rect width="720" height="400" fill="#fafaf7"/>
+  <style>
+    .box{fill:#fff;stroke:#0f2a4a;stroke-width:2}
+    .soft{fill:#e3e8ef;stroke:#0f2a4a;stroke-width:2}
+    .acc{fill:#f4e4dd;stroke:#c85c3c;stroke-width:2}
+    .dash{fill:#fafaf7;stroke:#c85c3c;stroke-width:2;stroke-dasharray:7 5}
+    .l{font:700 24px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .m{font:700 20px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .s{font:500 19px Inter,"Helvetica Neue",Arial,sans-serif;fill:#555}
+    .a{stroke:#0f2a4a;stroke-width:2;fill:none;marker-end:url(#ar)}
+    .p{stroke:#c85c3c;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/></marker></defs>
+
+  <rect class="soft" x="16" y="20" width="150" height="84" rx="10"/><text class="l" x="91" y="56" text-anchor="middle">Public</text><text class="l" x="91" y="84" text-anchor="middle">dataset</text>
+  <line class="a" x1="166" y1="62" x2="196" y2="62"/>
+  <rect class="box" x="196" y="20" width="150" height="84" rx="10"/><text class="l" x="271" y="56" text-anchor="middle">Contract</text><text class="l" x="271" y="84" text-anchor="middle">checks</text>
+  <line class="a" x1="346" y1="62" x2="376" y2="62"/>
+  <rect class="box" x="376" y="20" width="150" height="84" rx="10"/><text class="l" x="451" y="56" text-anchor="middle">dbt</text><text class="l" x="451" y="84" text-anchor="middle">models</text>
+  <line class="a" x1="526" y1="62" x2="556" y2="62"/>
+  <rect class="soft" x="556" y="20" width="148" height="84" rx="10"/><text class="l" x="630" y="72" text-anchor="middle">Dashboard</text>
+  <line class="p" x1="91" y1="104" x2="91" y2="170"/><line class="p" x1="271" y1="104" x2="271" y2="170"/><line class="p" x1="451" y1="104" x2="451" y2="170"/><line class="p" x1="630" y1="104" x2="630" y2="170"/>
+  <rect class="dash" x="16" y="170" width="688" height="210" rx="12"/>
+  <text class="l" x="360" y="208" text-anchor="middle">OpenMetadata catalog layer</text>
+  <rect class="acc" x="40" y="228" width="300" height="56" rx="10"/><text class="m" x="190" y="263" text-anchor="middle">Glossary terms</text>
+  <rect class="acc" x="380" y="228" width="300" height="56" rx="10"/><text class="m" x="530" y="263" text-anchor="middle">Owners and stewards</text>
+  <rect class="acc" x="40" y="302" width="300" height="56" rx="10"/><text class="m" x="190" y="337" text-anchor="middle">Classification tags</text>
+  <rect class="acc" x="380" y="302" width="300" height="56" rx="10"/><text class="m" x="530" y="337" text-anchor="middle">Quality test results</text>
+</svg>

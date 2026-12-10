@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t d">
+  <title id="t">Risk Ledger</title>
+  <desc id="d">An AI use case is taken in, placed in one of four risk tiers, mapped to NIST AI RMF controls, then approved by an owner with a review date.</desc>
+  <rect width="720" height="480" fill="#fafaf7"/>
+  <style>
+    .box{fill:#fff;stroke:#0f2a4a;stroke-width:2}
+    .soft{fill:#e3e8ef;stroke:#0f2a4a;stroke-width:2}
+    .acc{fill:#f4e4dd;stroke:#c85c3c;stroke-width:2}
+    .dash{fill:#fafaf7;stroke:#c85c3c;stroke-width:2;stroke-dasharray:7 5}
+    .l{font:700 24px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .m{font:700 20px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .s{font:500 19px Inter,"Helvetica Neue",Arial,sans-serif;fill:#555}
+    .a{stroke:#0f2a4a;stroke-width:2;fill:none;marker-end:url(#ar)}
+    .p{stroke:#c85c3c;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/></marker></defs>
+
+  <rect class="soft" x="160" y="16" width="400" height="60" rx="10"/><text class="l" x="360" y="54" text-anchor="middle">AI use-case intake</text>
+  <line class="a" x1="360" y1="76" x2="360" y2="108"/>
+  <text class="s" x="360" y="130" text-anchor="middle">EU AI Act risk tier</text>
+  <rect class="box" x="16" y="144" width="164" height="64" rx="10"/><text class="m" x="98" y="183" text-anchor="middle">Prohibited</text>
+  <rect class="acc" x="192" y="144" width="164" height="64" rx="10"/><text class="m" x="274" y="183" text-anchor="middle">High-risk</text>
+  <rect class="box" x="364" y="144" width="164" height="64" rx="10"/><text class="m" x="446" y="183" text-anchor="middle">Transparency</text>
+  <rect class="box" x="540" y="144" width="164" height="64" rx="10"/><text class="m" x="622" y="183" text-anchor="middle">Minimal</text>
+  <line class="a" x1="360" y1="208" x2="360" y2="244"/>
+  <text class="s" x="360" y="266" text-anchor="middle">Controls mapped to NIST AI RMF</text>
+  <rect class="soft" x="16" y="280" width="164" height="60" rx="10"/><text class="m" x="98" y="316" text-anchor="middle">Govern</text>
+  <rect class="soft" x="192" y="280" width="164" height="60" rx="10"/><text class="m" x="274" y="316" text-anchor="middle">Map</text>
+  <rect class="soft" x="364" y="280" width="164" height="60" rx="10"/><text class="m" x="446" y="316" text-anchor="middle">Measure</text>
+  <rect class="soft" x="540" y="280" width="164" height="60" rx="10"/><text class="m" x="622" y="316" text-anchor="middle">Manage</text>
+  <line class="a" x1="360" y1="340" x2="360" y2="376"/>
+  <rect class="acc" x="130" y="376" width="460" height="64" rx="10"/><text class="l" x="360" y="416" text-anchor="middle">Owner approval, review date</text>
+  <text class="s" x="360" y="468" text-anchor="middle">Unclear cases go to legal review</text>
+</svg>

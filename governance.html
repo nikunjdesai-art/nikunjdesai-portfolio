@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Governance &amp; Data Quality · Nikunj Desai</title>
-<meta name="description" content="Data governance and data quality case studies and public-data projects by Nikunj Desai: operating model, council, glossary, policy, quality rules, lineage, monitoring and reporting.">
+<meta name="description" content="Data governance and data quality case studies and public-data projects by Nikunj Desai: policy and standards, target operating model, data quality rules and scorecards, ownership and stewardship, lineage and governance automation.">
 <meta name="theme-color" content="#0f2a4a">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23fafaf7'%3END%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
@@ -29,7 +29,7 @@
   <div class="hero__content">
     <span class="hero__badge">Data Governance &amp; Data Quality</span>
     <h1 class="hero__title">Trusted data, clear ownership</h1>
-    <p class="hero__tagline">Case studies from Marsh McLennan, and hands-on projects on public data that you can open on GitHub.</p>
+    <p class="hero__tagline">Case studies from Marsh McLennan, UBS, Morgan Stanley and Goldman Sachs, and hands-on projects on public data that you can open on GitHub.</p>
     <div class="roles-fit" aria-label="Roles I fit">
       <span class="roles-fit__label">Roles I fit</span>
       <span class="hero__role">Data Governance Lead</span>
@@ -41,24 +41,68 @@
       <a href="https://www.linkedin.com/in/desainikunj/" class="btn btn--secondary" target="_blank" rel="noreferrer">LinkedIn</a>
     </div>
     <div class="subnav" style="margin-top:1.4rem;">
-      <a href="#governance">Governance</a>
+      <a href="#policy">Policy &amp; Operating Model</a>
       <a href="#data-quality">Data Quality</a>
+      <a href="#stewardship">Ownership &amp; Stewardship</a>
+      <a href="#automation">Automation</a>
       <a href="#thought-leadership">Writing &amp; podcast</a>
     </div>
   </div>
 </section>
 
+
+<div class="filterbar" id="filterbar" aria-label="Filter projects">
+  <div class="container">
+    <div class="filterbar__row" role="group" aria-label="Filter by domain">
+      <span class="filterbar__label" aria-hidden="true">Domain</span>
+      <div class="filterbar__chips">
+          <button type="button" class="fchip" data-group="domain" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="fchip" data-group="domain" data-value="policy" aria-pressed="false">Policy &amp; Operating Model</button>
+          <button type="button" class="fchip" data-group="domain" data-value="data-quality" aria-pressed="false">Data Quality</button>
+          <button type="button" class="fchip" data-group="domain" data-value="stewardship" aria-pressed="false">Ownership &amp; Stewardship</button>
+          <button type="button" class="fchip" data-group="domain" data-value="automation" aria-pressed="false">Governance Automation</button>
+          <button type="button" class="fchip" data-group="domain" data-value="regulatory-reporting" aria-pressed="false">Regulatory Reporting</button>
+          <button type="button" class="fchip" data-group="domain" data-value="reference-data" aria-pressed="false">Reference Data</button>
+      </div>
+    </div>
+    <div class="filterbar__row filterbar__row--second">
+      <div class="filterbar__group" role="group" aria-label="Filter by type">
+        <span class="filterbar__label" aria-hidden="true">Type</span>
+        <div class="filterbar__chips">
+          <button type="button" class="fchip" data-group="type" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="fchip" data-group="type" data-value="employer" aria-pressed="false">Employer case studies</button>
+          <button type="button" class="fchip" data-group="type" data-value="independent" aria-pressed="false">Independent projects</button>
+        </div>
+      </div>
+      <div class="filterbar__group" role="group" aria-label="Filter by employer">
+        <span class="filterbar__label" aria-hidden="true">Employer</span>
+        <div class="filterbar__chips">
+          <button type="button" class="fchip" data-group="employer" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="fchip" data-group="employer" data-value="marsh" aria-pressed="false">Marsh McLennan</button>
+          <button type="button" class="fchip" data-group="employer" data-value="ubs" aria-pressed="false">UBS</button>
+          <button type="button" class="fchip" data-group="employer" data-value="morgan-stanley" aria-pressed="false">Morgan Stanley</button>
+          <button type="button" class="fchip" data-group="employer" data-value="goldman-sachs" aria-pressed="false">Goldman Sachs</button>
+        </div>
+      </div>
+      <p class="filterbar__count" id="filterCount" aria-live="polite">Showing 18 of 18</p>
+    </div>
+  </div>
+</div>
+<div class="filter-empty" id="filterEmpty" hidden>
+  <div class="container"><p>No matches. <button type="button" class="filter-empty__clear" id="filterClear">Clear filters</button></p></div>
+</div>
+
 <main>
-  <section class="section" id="governance">
+  <section class="section" id="policy">
     <div class="container">
       <div class="section__head">
         <span class="eyebrow">Part 1</span>
-        <h2>Governance</h2>
-        <p class="sub">Operating model · council · glossary and dictionary · policy</p>
+        <h2>Data Governance Policy &amp; Standards · Target Operating Model</h2>
+        <p class="sub">Policy, standards, operating model, reference data and CDEs.</p>
       </div>
-      <div class="group-head"><h3>Case studies</h3><span class="meta">Marsh McLennan · 2022–Oct 2025</span></div>
+      <div class="group-head"><h3>Case studies</h3><span class="meta"><span style="white-space:nowrap">Marsh McLennan · 2022–Oct 2025</span> · <span style="white-space:nowrap">Morgan Stanley · 2015–2017</span> · <span style="white-space:nowrap">Goldman Sachs · 2013–2015</span></span></div>
       <div class="dg-grid">
-        <article class="dg-card" id="dg-operating-model">
+        <article class="dg-card" id="dg-operating-model" data-domains="policy" data-type="employer" data-employer="marsh">
           <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
           <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Operating model</span></div>
           <h4>Enterprise Data Governance Operating Model</h4>
@@ -71,58 +115,84 @@
             </details>
           </div>
         </article>
-        <article class="dg-card" id="dg-council">
+        <article class="dg-card" id="dg-reference-data" data-domains="policy reference-data" data-type="employer" data-employer="marsh">
           <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Council</span></div>
-          <h4>Cross-Functional Data Governance Council</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>New product and regional requirements had no single forum, so definitions drifted.</dd><dt>My role</dt><dd>Coordinated the council and its reviews of new requirements and definitions.</dd><dt>Approach</dt><dd>Standing council of business, analytics, architecture and operations leaders.</dd><dt>Tools</dt><dd>Business glossary · Change control</dd><dt>Outcome</dt><dd>A durable forum for dictionary decisions instead of one-off project negotiations.</dd></dl>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Reference data</span><span class="topic-pill topic-pill--gov">CDEs</span><span class="topic-pill topic-pill--gov">AI readiness</span></div>
+          <h4>Global Reference Data Standards &amp; AI-Critical CDEs</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Reference data and CDE requirements differed by region, source system and line of business, so data could not be centralized.</dd><dt>My role</dt><dd>Led the global Reference Data standards across lines of business and regions.</dd><dt>Approach</dt><dd>A systematic framework for how CDE requirements vary by region, source system and line of business, built from stakeholder interviews across functions.</dd><dt>Tools</dt><dd>Reference data standards · CDE framework</dd><dt>Outcome</dt><dd>Global standards adopted across the organization; line-of-business product standards supported digital product adoption.</dd></dl>
           <div class="dg-card__actions">
             <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>Intake came from consumption use cases, data-capture projects and regional data leads. The council reviewed proposed elements against agreed business use cases, approved what joined the enterprise master, then applied stewardship, quality, lineage and privacy controls.</p><img src="assets/dg-council-process.svg" alt="Council process: intake, review and approval, adopt in the enterprise master, govern" loading="lazy"></div>
+              <div class="dg-more__body"><p>I interviewed stakeholders across functions and synthesized their input into one set of global standards, with product standards for each line of business.</p><p>For AI, I separated AI-critical data elements, which need strict global consistency, from elements that can allow local variation, and prioritized CDEs by their strategic importance to AI initiatives.</p></div>
             </details>
           </div>
         </article>
-        <article class="dg-card" id="dg-glossary">
-          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary &amp; dictionary</span></div>
-          <h4>Enterprise Glossary and Data Dictionary</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>The same business concepts were named and defined differently across applications.</dd><dt>My role</dt><dd>Led the work to agree definitions and map them to the dictionary and physical fields.</dd><dt>Approach</dt><dd>Council-approved definitions; moved from Excel glossaries to a governed catalog.</dd><dt>Tools</dt><dd>Informatica CDGC · Databricks</dd><dt>Outcome</dt><dd>Standardized 400+ data terms into 80 enterprise definitions.</dd></dl>
+        <article class="dg-card" id="ms-reference-data" data-domains="reference-data policy" data-type="employer" data-employer="morgan-stanley">
+          <div class="dg-card__kind">Morgan Stanley · 2015–2017</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Reference data</span><span class="topic-pill topic-pill--gov">Reference data reporting</span></div>
+          <h4>Reference Data Management &amp; Corporate Actions</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Trading desks and downstream risk and finance systems depended on accurate reference data for equities, listed derivatives and corporate actions, which changed every day.</dd><dt>My role</dt><dd>Managed reference data and reference data reporting for equities, listed derivatives, and corporate actions.</dd><dt>Approach</dt><dd>Kept reference data current through the daily changes to equities, listed derivatives and corporate actions, directly supporting trading desks and downstream risk and finance systems.</dd><dt>Tools</dt><dd>Reference data management · Reference data reporting · Corporate actions</dd><dt>Outcome</dt><dd>Delivered corporate actions processing enhancements that reduced manual intervention and accelerated settlement workflow.</dd></dl>
           <div class="dg-card__actions">
-            <a class="btn btn--sm btn--outline" href="#nyc311-glossary" title="See the NYC 311 glossary project">Public version →</a>
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>Project-level term lists were reconciled with the enterprise dictionary before new fields were added. Moving glossary and dictionary management onto Informatica CDGC and Databricks improved scalability, auditability and end-to-end lineage.</p><img src="assets/dg-glossary.svg" alt="Glossary standardization: scattered terms, council-approved glossary, data dictionary, applications" loading="lazy"></div>
+              <div class="dg-more__body"><p>The work covered the ongoing, day-to-day changes to reference data for equities and listed derivatives, as well as corporate actions.</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="gs-regulatory-reporting" data-domains="regulatory-reporting policy" data-type="employer" data-employer="goldman-sachs">
+          <div class="dg-card__kind">Goldman Sachs · 2013–2015</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Regulatory reporting</span><span class="topic-pill topic-pill--gov">Compliance</span></div>
+          <h4>Client Regulatory Reporting &amp; Compliance (Dodd-Frank, FATCA)</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Clients had to comply with regulations such as Dodd-Frank and FATCA, and needed to understand what information to provide for reporting.</dd><dt>My role</dt><dd>Made sure clients complied with the required regulations, including Dodd-Frank and FATCA, and sent the reports to the regulatory reporting teams.</dd><dt>Approach</dt><dd>Worked directly with clients, mostly high-net-worth individuals, to help them understand the regulations and share the information needed for reporting.</dd><dt>Tools</dt><dd>Regulatory reporting (EMIR, UK FATCA, derivative reporting) · Reconciliation</dd><dt>Outcome</dt><dd>Drove process enhancements that removed reconciliation breaks and strengthened audit readiness.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Delivered EMIR, UK FATCA, and derivative regulatory reporting across multiple EMEA jurisdictions, partnering with Legal, Compliance, and Technology.</p></div>
             </details>
           </div>
         </article>
       </div>
-      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data and public frameworks</span></div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data, runnable on GitHub</span></div>
       <div class="dg-grid">
-        <article class="dg-card" id="nyc311-glossary">
+        <article class="dg-card" id="dg-policy" data-domains="policy regulatory-reporting" data-type="independent" data-employer="">
           <div class="dg-card__kind">Independent project · public data</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary &amp; dictionary</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
-          <h4>NYC 311 Business Glossary and Data Dictionary</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>Open 311 data has field names but no agreed business definitions or owners.</dd><dt>My role</dt><dd>Designed the template and wrote the terms, roles and workflow.</dd><dt>Approach</dt><dd>Glossary linked to source fields, data quality rules and sensitivity levels.</dd><dt>Tools</dt><dd>CSV · Markdown · YAML rule links</dd><dt>Outcome</dt><dd>19 business terms, 18 dictionary fields, and a propose → review → approve → publish workflow.</dd></dl>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Policy</span><span class="topic-pill topic-pill--gov">Standards</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Data Governance Policy &amp; Standards</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Governance stalls when no one can say which rules apply to which data.</dd><dt>My role</dt><dd>Wrote the policy, five standards and the controls that test them.</dd><dt>Approach</dt><dd>8 policy statements tied to CDE, data quality, metadata, lineage and reference-data standards, each with a machine-checkable control.</dd><dt>Tools</dt><dd>Markdown · YAML · Python</dd><dt>Outcome</dt><dd>Applied to 21 CDEs in two domains: 86.5% of in-scope items compliant, 0 blocking failures.</dd></dl>
           <div class="dg-card__actions">
-            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/business-glossary" target="_blank" rel="noreferrer">View on GitHub</a>
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/governance-policy-operating-model" target="_blank" rel="noreferrer">View on GitHub</a>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>Each term has a definition, an owner role, a steward role, its source field, the data quality rule that enforces it, a sensitivity level and a status. Address and coordinates are marked Restricted because they can point to a private residence.</p><p>The template columns are reusable for any domain.</p></div>
+              <div class="dg-more__body"><p>Policy statements cover owners and stewards for every CDE, approved definitions, automated quality rules, lineage to the system of origin, issue management, golden records for reference data, steward approval for AI-drafted metadata, and data contracts.</p><p>Standards follow BCBS 239 themes and separate global CDEs, which keep one definition everywhere, from local ones, which may vary by region with the variation documented.</p></div>
             </details>
           </div>
         </article>
-        <article class="dg-card" id="risk-ledger">
-          <div class="dg-card__kind">Independent concept</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Policy</span></div>
-          <h4>Risk Ledger: AI Use-Case Register</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>AI policy is hard to apply use case by use case without a shared register.</dd><dt>My role</dt><dd>Designing the register and its control mapping.</dd><dt>Approach</dt><dd>Sort each use case into an EU AI Act tier and map its controls to the NIST AI RMF.</dd><dt>Tools</dt><dd>EU AI Act · NIST AI RMF · Python</dd><dt>Outcome</dt><dd>Planned: a register template and worked examples on public use cases.</dd></dl>
+        <article class="dg-card" id="dg-tom" data-domains="policy stewardship" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Operating model</span><span class="topic-pill topic-pill--gov">Data model</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Target Operating Model &amp; Logical Data Model</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Roles, forums and data structures are often defined apart, so no one sees how ownership and data connect.</dd><dt>My role</dt><dd>Designed the operating model, RACI and the conceptual-to-logical model.</dd><dt>Approach</dt><dd>Federated model with council, owners and stewards; RACI for 12 activities and 6 roles; a 7-entity logical model for regulatory and reference data.</dd><dt>Tools</dt><dd>Mermaid · YAML · Python · DuckDB</dd><dt>Outcome</dt><dd>36 of 36 logical attributes verified against real columns; 2 glossary naming gaps and 1 missing join found.</dd></dl>
           <div class="dg-card__actions">
-            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/governance-policy-operating-model/operating-model" target="_blank" rel="noreferrer">View on GitHub</a>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+              <div class="dg-more__body"><p>The logical model connects reporting institutions, financial and capital positions, legal entities, trading venues, CDEs and glossary terms across the public sources used in the other projects. A script checks every attribute and relationship against the real data.</p><img src="assets/logical-model.png" alt="Logical data model: reporting institution, financial and capital position, legal entity, trading venue, CDE, glossary term" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="ref-golden-record" data-domains="reference-data" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Reference data</span><span class="topic-pill topic-pill--gov">Master data</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Reference Data Golden Record (LEI / MIC)</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Entity and venue reference data comes from several sources with conflicting or stale values.</dd><dt>My role</dt><dd>Designed the survivorship rules, breaks log and checks, and built the pipeline.</dd><dt>Approach</dt><dd>Matched 2,313 active ISO 10383 venues with GLEIF MIC-to-LEI and LEI records; source precedence per attribute; LEI check digits validated.</dd><dt>Tools</dt><dd>Python · pandas · GX Core · GLEIF API</dd><dt>Outcome</dt><dd>2,313 golden records; 1,325 breaks logged with owner and action, including 191 venues whose operator LEI is lapsed or retired.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/reference-data-golden-record" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><ul><li>LEIs: 1,021 agree in both sources, 875 only in ISO, 417 in neither, 0 conflicts.</li><li>GX Core: 6 of 8 checks pass; LEI populated 81.97%, surviving LEI issued 89.93%.</li><li>Uses free public reference sources; the same pattern applies to licensed vendor feeds.</li></ul><img src="assets/golden-record-breaks.png" alt="Breaks by type in the venue golden record" loading="lazy"></div>
             </details>
           </div>
         </article>
@@ -134,12 +204,16 @@
     <div class="container">
       <div class="section__head">
         <span class="eyebrow">Part 2</span>
-        <h2>Data Quality</h2>
-        <p class="sub">Rules · lineage · monitoring · reporting</p>
+        <h2>Data Quality Rules &amp; Scorecards</h2>
+        <p class="sub">Rules mapped to CDEs, scorecards, issue management and data contracts.</p>
       </div>
-      <div class="group-head"><h3>Case studies</h3><span class="meta">Marsh McLennan · 2022–Oct 2025</span></div>
+      <div class="dq-impact" aria-label="Data quality impact">
+        <span class="dq-impact__label">Data quality impact</span>
+        <span class="dq-impact__metrics">60% reduction in risk incidents <span class="sep">·</span> $8M in avoided trading losses</span>
+      </div>
+      <div class="group-head"><h3>Case studies</h3><span class="meta"><span style="white-space:nowrap">Marsh McLennan · 2022–Oct 2025</span> · <span style="white-space:nowrap">UBS · 2017–2022</span> · <span style="white-space:nowrap">Morgan Stanley · 2015–2017</span></span></div>
       <div class="dg-grid">
-        <article class="dg-card" id="dq-lineage-quality">
+        <article class="dg-card" id="dq-lineage-quality" data-domains="data-quality" data-type="employer" data-employer="marsh">
           <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
           <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Lineage</span><span class="topic-pill topic-pill--dq">Rules</span></div>
           <h4>Data Lineage and Data Quality Controls</h4>
@@ -152,14 +226,53 @@
             </details>
           </div>
         </article>
+        <article class="dg-card" id="ubs-recon-exception" data-domains="data-quality regulatory-reporting" data-type="employer" data-employer="ubs">
+          <div class="dg-card__kind">UBS · 2017–2022</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Reconciliation</span><span class="topic-pill topic-pill--dq">Exception reporting</span><span class="topic-pill topic-pill--dq">BCBS 239</span></div>
+          <h4>BCBS 239 Reconciliation &amp; Exception Reporting</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Data across Trading, Risk and Finance needed to be reconciled, with exceptions reported and tracked.</dd><dt>My role</dt><dd>Established reconciliation and exception reporting across 20,000+ controls aligned to BCBS 239 risk-data aggregation and reporting principles.</dd><dt>Approach</dt><dd>Control-level reconciliation with exception reporting, and data risk posture presented to senior Risk and Finance leadership on a monthly cadence.</dd><dt>Tools</dt><dd>Reconciliation · Exception reporting · BCBS 239</dd><dt>Outcome</dt><dd>Led a 16-person offshore team delivering multi-country data risk reporting for Trading, Risk, and Finance.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Presented data risk posture to senior Risk and Finance leadership on a monthly cadence.</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="ubs-dq-function" data-domains="data-quality regulatory-reporting" data-type="employer" data-employer="ubs">
+          <div class="dg-card__kind">UBS · 2017–2022</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">DQ function</span><span class="topic-pill topic-pill--dq">Automated monitoring</span></div>
+          <h4>Data Quality Function &amp; Automated Monitoring</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Data quality needed a dedicated function with monitoring that ran automatically.</dd><dt>My role</dt><dd>Built and ran the data quality function.</dd><dt>Approach</dt><dd>Automated monitoring controls developed in Alteryx, aligned to BCBS 239 principles.</dd><dt>Tools</dt><dd>Alteryx</dd><dt>Outcome</dt><dd>Built and ran the data quality function, reducing risk incidents by 60% through automated monitoring controls developed in Alteryx.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>I also authored the control framework documentation and testing protocols that became the reference model for subsequent DQ onboarding across additional business lines.</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="ms-issue-incident" data-domains="data-quality" data-type="employer" data-employer="morgan-stanley">
+          <div class="dg-card__kind">Morgan Stanley · 2015–2017</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Issue &amp; incident management</span><span class="topic-pill topic-pill--dq">Incident reporting</span></div>
+          <h4>Data Quality Issue &amp; Incident Management</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>When reference data updates had issues, they had to be reported and resolved within trading-day SLAs.</dd><dt>My role</dt><dd>Handled incident reporting and resolution when reference data updates had issues.</dd><dt>Approach</dt><dd>Worked with Market Data, Middle Office and Technology to report and resolve reference data update issues within trading-day SLAs.</dd><dt>Tools</dt><dd>Incident reporting · Exception handling · SLAs</dd><dt>Outcome</dt><dd>Partnered with Market Data, Middle Office, and Technology to resolve data exceptions within trading-day SLAs, protecting P&amp;L from corporate action misbookings.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Issues were handled as they came up in the daily reference data updates, through incident reporting and resolution.</p></div>
+            </details>
+          </div>
+        </article>
       </div>
-      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data and public frameworks</span></div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data, runnable on GitHub</span></div>
       <div class="dg-grid">
-        <article class="dg-card" id="nyc311-dq">
+        <article class="dg-card" id="nyc311-dq" data-domains="data-quality stewardship" data-type="independent" data-employer="">
           <div class="dg-card__kind">Independent project · public data</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Rules</span><span class="topic-pill topic-pill--dq">Monitoring</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
-          <h4>NYC 311 Data Quality Checks</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>City 311 reporting is only as good as its dates, statuses and locations.</dd><dt>My role</dt><dd>Defined the rules, built the checks and wrote the findings.</dd><dt>Approach</dt><dd>15 rules across completeness, validity, uniqueness, consistency and timeliness on 50,000 requests.</dd><dt>Tools</dt><dd>Python · pandas · YAML rules · Socrata API</dd><dt>Outcome</dt><dd>13 of 15 rules passed; 5,263 aged open requests and 634 status conflicts flagged, broken down by agency.</dd></dl>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Rules</span><span class="topic-pill topic-pill--dq">Scorecard</span><span class="topic-pill topic-pill--dq">Issues</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>NYC 311 Data Quality Rules, Scorecard &amp; Issue Log</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>City 311 reporting is only as good as its dates, statuses and locations.</dd><dt>My role</dt><dd>Defined the rules, CDEs and owners, built the checks and wrote the findings.</dd><dt>Approach</dt><dd>15 rules on 50,000 requests, mapped to 8 CDEs, with a scorecard by dimension and an issue log with owner, target date and age.</dd><dt>Tools</dt><dd>Python · pandas · YAML rules · Socrata API</dd><dt>Outcome</dt><dd>13 of 15 rules passed; 2 of 8 CDEs at risk; 5 issues logged, each with the agency that owns most failing rows.</dd></dl>
           <div class="dg-card__actions">
             <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/nyc311-data-quality" target="_blank" rel="noreferrer">View on GitHub</a>
             <details class="dg-more">
@@ -168,36 +281,117 @@
 <ul>
 <li>5,263 requests (10.53%) not Closed more than 30 days after creation; 45% sit with one agency.</li>
 <li>634 rows (1.27%) have a closure date but a non-Closed status; 85% from one agency.</li>
-<li>768 rows (1.54%) missing coordinates; 16 rows closed before they were created.</li>
-<li>0 duplicate keys and 0 future dates.</li>
+<li>Average pass rate 99.04%; Timeliness is the weakest dimension at 94.74%.</li>
+<li>768 rows (1.54%) missing coordinates; 16 rows closed before they were created; 0 duplicate keys.</li>
 </ul>
 <img src="assets/nyc311-dq-failures.png" alt="Failing rows per data quality rule, NYC 311 sample" loading="lazy"></div>
             </details>
           </div>
         </article>
-        <article class="dg-card" id="contract-keeper">
-          <div class="dg-card__kind">Independent concept</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Rules</span><span class="topic-pill topic-pill--dq">Monitoring</span></div>
-          <h4>Contract Keeper: Data Contracts</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>Downstream reports break when an upstream dataset changes without warning.</dd><dt>My role</dt><dd>Designing the contracts, checks and escalation path.</dd><dt>Approach</dt><dd>Data contracts on an open dataset, with a named owner and automated checks.</dd><dt>Tools</dt><dd>Great Expectations / Soda Core · dbt · SQL</dd><dt>Outcome</dt><dd>Planned: contract files, automated checks and a breach runbook.</dd></dl>
+        <article class="dg-card" id="contract-keeper" data-domains="data-quality regulatory-reporting" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Data contracts</span><span class="topic-pill topic-pill--dq">CDEs</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Contract Keeper: Data Contracts for CDEs</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Downstream reports break when upstream data changes without warning.</dd><dt>My role</dt><dd>Wrote the contracts, checks and escalation path.</dd><dt>Approach</dt><dd>Contracts at two lineage nodes of public bank Call Report data, with owner, SLA, escalation and checks per CDE.</dd><dt>Tools</dt><dd>GX Core · YAML (ODCS) · DuckDB</dd><dt>Outcome</dt><dd>22 checks on 4,267 banks: 19 pass, 3 breaches logged; CDEs with an automated check rose from 4 of 13 to 12 of 13.</dd></dl>
           <div class="dg-card__actions">
-            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/contract-keeper" target="_blank" rel="noreferrer">View on GitHub</a>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+              <div class="dg-more__body"><p>One rule was tuned before escalation. The first version flagged 1,633 banks whose Tier 1 capital exceeded equity; all of them had negative accumulated other comprehensive income, which regulatory capital excludes. The revised rule adds it back and flags none.</p><p>The remaining breaches are capital ratios above 100% at small banks, sent to the steward for review.</p></div>
             </details>
           </div>
         </article>
-        <article class="dg-card" id="assurance-board">
-          <div class="dg-card__kind">Independent concept</div>
-          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Reporting</span></div>
-          <h4>Assurance Board: Governance KPIs</h4>
-          <dl class="dg-facts"><dt>Problem</dt><dd>Quality, lineage and AI-risk metrics live in different places, with no single view.</dd><dt>My role</dt><dd>Designing the KPI set and the dashboard.</dd><dt>Approach</dt><dd>One executive view of quality scores, lineage coverage, open remediations and AI-risk reviews.</dd><dt>Tools</dt><dd>Tableau · Streamlit</dd><dt>Outcome</dt><dd>Planned: KPI definitions and a dashboard prototype on public data.</dd></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stewardship">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Part 3</span>
+        <h2>Data Ownership &amp; Stewardship</h2>
+        <p class="sub">Owners and stewards, council, glossary and steward review.</p>
+      </div>
+      <div class="group-head"><h3>Case studies</h3><span class="meta"><span style="white-space:nowrap">Marsh McLennan · 2022–Oct 2025</span></span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="dg-council" data-domains="stewardship policy" data-type="employer" data-employer="marsh">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Council</span></div>
+          <h4>Cross-Functional Data Governance Council</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>New product and regional requirements had no single forum, so definitions drifted.</dd><dt>My role</dt><dd>Coordinated the council and its reviews of new requirements and definitions.</dd><dt>Approach</dt><dd>Standing council of business, analytics, architecture and operations leaders.</dd><dt>Tools</dt><dd>Business glossary · Change control</dd><dt>Outcome</dt><dd>A durable forum for dictionary decisions instead of one-off project negotiations.</dd></dl>
           <div class="dg-card__actions">
-            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
             <details class="dg-more">
               <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
-              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+              <div class="dg-more__body"><p>Intake came from consumption use cases, data-capture projects and regional data leads. The council reviewed proposed elements against agreed business use cases, approved what joined the enterprise master, then applied stewardship, quality, lineage and privacy controls.</p><img src="assets/dg-council-process.svg" alt="Council process: intake, review and approval, adopt in the enterprise master, govern" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="dg-glossary" data-domains="stewardship" data-type="employer" data-employer="marsh">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary &amp; dictionary</span><span class="topic-pill topic-pill--gov">CDEs</span></div>
+          <h4>Enterprise Glossary, Data Dictionary &amp; CDEs</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>The same business concepts were named and defined differently across business areas and applications.</dd><dt>My role</dt><dd>Defined CDEs and built data dictionaries for key source and consumption applications.</dd><dt>Approach</dt><dd>A common business vocabulary across business areas and applications; council-approved definitions, moved from Excel glossaries to a governed catalog.</dd><dt>Tools</dt><dd>Informatica CDGC · Databricks</dd><dt>Outcome</dt><dd>Standardized 400+ data terms into 80 enterprise definitions.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--outline" href="#nyc311-glossary" title="See the business glossary project">Public version →</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>The shared vocabulary improved business and risk analysis, and the CDE definitions and data dictionaries supported digital integration of applications. Project-level term lists were reconciled with the enterprise dictionary before new fields were added.</p><img src="assets/dg-glossary.svg" alt="Glossary standardization: scattered terms, council-approved glossary, data dictionary, applications" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data, runnable on GitHub</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="nyc311-glossary" data-domains="stewardship automation" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary</span><span class="topic-pill topic-pill--gov">Stewardship</span><span class="topic-pill topic-pill--gov">AI-assisted</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Business Glossary with AI-Drafted Terms &amp; Steward Review</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Building a governed glossary by hand is slow, and unreviewed AI drafts can't be trusted.</dd><dt>My role</dt><dd>Designed the template and steward workflow; built the drafting and check pipeline.</dd><dt>Approach</dt><dd>19 NYC 311 terms and an 18-field dictionary, plus 25 finance terms drafted by a local open model grounded in FIBO, auto-checked, then routed to a steward.</dd><dt>Tools</dt><dd>Python · FIBO · local open LLM · OpenMetadata format</dd><dt>Outcome</dt><dd>19 of 25 AI drafts grounded in FIBO; 12 passed the checks and await steward review; none published without approval.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/business-glossary" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Each term has a definition, owner and steward roles, source field, linked quality rule, sensitivity and status. Workflow: propose, steward review, owner approval, publish.</p><p>Automatic checks flag ungrounded or off-reference drafts; for example, one draft said a business registry is kept by banks, which the reference does not say, and it was flagged for rework.</p></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="automation">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Part 4</span>
+        <h2>Governance Automation</h2>
+        <p class="sub">Lineage as code, policy-as-code checks and AI-assisted metadata with human review.</p>
+      </div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data, runnable on GitHub</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="reg-lineage" data-domains="regulatory-reporting automation" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Lineage</span><span class="topic-pill topic-pill--dq">Catalog</span><span class="topic-pill topic-pill--dq">BCBS 239</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Regulatory Reporting Lineage (BCBS 239-style)</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Banks must trace regulatory-report figures back to source systems, but lineage is often undocumented.</dd><dt>My role</dt><dd>Built the pipeline, catalog metadata and lineage measurement.</dd><dt>Approach</dt><dd>dbt models on public FFIEC Call Report data for 4,267 banks; CDEs, owners and definitions as catalog metadata; column lineage parsed from SQL and emitted as OpenLineage events.</dd><dt>Tools</dt><dd>dbt Core · DuckDB · OpenLineage · Python</dd><dt>Outcome</dt><dd>18 of 19 report columns (94.7%) traced to 31 source items; the one gap is logged.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/lineage-regulatory-reporting" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Catalog and lineage skills here transfer directly to Collibra and Informatica CDGC: CDE flags, stewardship, glossary links and column-level lineage. The metadata is in formats OpenMetadata and DataHub ingest.</p><img src="assets/reg-lineage.png" alt="Column-level lineage from FFIEC source items through dbt staging to the report" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="gov-automation" data-domains="automation policy" data-type="independent" data-employer="">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Policy as code</span><span class="topic-pill topic-pill--dq">CI</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>Governance Checks in CI (Policy-as-Code)</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Policy compliance is usually checked by hand, after the fact.</dd><dt>My role</dt><dd>Wrote the policy checks and the CI workflow.</dd><dt>Approach</dt><dd>One script tests every register and run output against the 8 policy statements; a workflow reruns rules, lineage, contracts and checks on each change.</dd><dt>Tools</dt><dd>Python · GitHub Actions · GX Core · dbt</dd><dt>Outcome</dt><dd>10 controls: 5 fully compliant, 0 blocking failures. The workflow has run locally, not yet on GitHub.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/governance-automation" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Gaps it surfaces: finance glossary definitions still await steward approval, one report column has no source lineage, and one CDE has no automated check. Blocking controls, such as publishing AI-drafted metadata without approval, fail the build.</p></div>
             </details>
           </div>
         </article>
@@ -262,5 +456,109 @@
   links.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ links.classList.remove("nav__links--open"); ham.setAttribute("aria-expanded", "false"); }); });
 })();
 </script>
+
+<script>
+(function () {
+  var bar = document.getElementById("filterbar");
+  if (!bar) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll("article.dg-card[data-domains]"));
+  var chips = Array.prototype.slice.call(bar.querySelectorAll(".fchip"));
+  var countEl = document.getElementById("filterCount");
+  var emptyEl = document.getElementById("filterEmpty");
+  var clearBtn = document.getElementById("filterClear");
+  var DOMAIN_SLUGS = chips.filter(function (c) { return c.dataset.group === "domain"; }).map(function (c) { return c.dataset.value; });
+  var SECTION_IDS = ["policy", "data-quality", "stewardship", "automation"];
+  var state = { domain: "all", type: "all", employer: "all" };
+  var total = cards.length;
+
+  function valid(group, v) {
+    return chips.some(function (c) { return c.dataset.group === group && c.dataset.value === v; });
+  }
+  function parseHash() {
+    var h = decodeURIComponent(location.hash.replace(/^#/, ""));
+    var st = { domain: "all", type: "all", employer: "all" };
+    if (!h) return st;
+    h.split("&").forEach(function (part) {
+      var eq = part.indexOf("=");
+      if (eq === -1) {
+        if (DOMAIN_SLUGS.indexOf(part) !== -1 && part !== "all") st.domain = part;
+      } else {
+        var k = part.slice(0, eq), v = part.slice(eq + 1);
+        if ((k === "type" || k === "employer") && valid(k, v)) st[k] = v;
+      }
+    });
+    return st;
+  }
+  function buildHash() {
+    var parts = [];
+    if (state.domain !== "all") parts.push(state.domain);
+    if (state.type !== "all") parts.push("type=" + state.type);
+    if (state.employer !== "all") parts.push("employer=" + state.employer);
+    return parts.length ? "#" + parts.join("&") : "";
+  }
+  function writeHash() {
+    var h = buildHash();
+    var url = location.pathname + location.search + h;
+    if (location.hash === h) return;
+    try {
+      if (h) history.replaceState(null, "", url);
+      else history.replaceState(null, "", location.pathname + location.search);
+    } catch (e) { /* file:// may block replaceState */ if (h) location.hash = h; }
+  }
+  function visible(card) {
+    var d = (card.dataset.domains || "").split(/\s+/);
+    if (state.domain !== "all" && d.indexOf(state.domain) === -1) return false;
+    if (state.type !== "all" && card.dataset.type !== state.type) return false;
+    if (state.employer !== "all" && card.dataset.employer !== state.employer) return false;
+    return true;
+  }
+  function apply(updateUrl) {
+    var shown = 0;
+    cards.forEach(function (c) { var v = visible(c); c.hidden = !v; if (v) shown++; });
+    // group headings ("Case studies" / "Independent projects") + their grid
+    document.querySelectorAll("main .group-head").forEach(function (gh) {
+      var grid = gh.nextElementSibling;
+      if (!grid || !grid.classList.contains("dg-grid")) return;
+      var any = grid.querySelectorAll("article.dg-card:not([hidden])").length > 0;
+      gh.hidden = !any; grid.hidden = !any;
+    });
+    // sections that hold cards
+    SECTION_IDS.forEach(function (id) {
+      var sec = document.getElementById(id);
+      if (!sec) return;
+      sec.hidden = sec.querySelectorAll("article.dg-card:not([hidden])").length === 0;
+    });
+    chips.forEach(function (c) {
+      c.setAttribute("aria-pressed", state[c.dataset.group] === c.dataset.value ? "true" : "false");
+    });
+    countEl.textContent = "Showing " + shown + " of " + total;
+    emptyEl.hidden = shown !== 0;
+    if (updateUrl) writeHash();
+  }
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      state[c.dataset.group] = c.dataset.value;
+      apply(true);
+    });
+  });
+  function clearAll() {
+    state = { domain: "all", type: "all", employer: "all" };
+    apply(true);
+  }
+  clearBtn.addEventListener("click", clearAll);
+  window.addEventListener("hashchange", function () {
+    state = parseHash();
+    apply(false);
+  });
+  state = parseHash();
+  apply(false);
+  // sticky offset follows the real header height
+  var nav = document.querySelector(".nav");
+  function setTop() { if (nav) bar.style.top = nav.offsetHeight + "px"; document.documentElement.style.setProperty("--filterbar-h", bar.offsetHeight + "px"); }
+  setTop();
+  window.addEventListener("resize", setTop);
+})();
+</script>
+
 </body>
 </html>

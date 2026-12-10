@@ -83,30 +83,61 @@
       <div class="section__head">
         <span class="eyebrow">Core work</span>
         <h2>Data Governance &amp; Data Quality</h2>
-        <p class="sub">Four case studies from Marsh McLennan and hands-on projects on public data, each with the problem, my role, the approach, the tools and the outcome.</p>
+        <p class="sub">Case studies from Marsh McLennan, UBS, Morgan Stanley and Goldman Sachs, and hands-on projects on public data, in four themes. Each card shows the problem, my role, the approach, the tools and the outcome.</p>
       </div>
       <div class="teaser">
         <div class="teaser__col">
-          <h3>Governance</h3>
-          <p>Operating model, council, glossary and dictionary, policy.</p>
+          <h3>1 · Policy &amp; Operating Model</h3>
+          <p>Policy, standards, operating model, reference data and CDEs.</p>
           <ul>
             <li><a href="governance.html#dg-operating-model">Enterprise Data Governance Operating Model</a> <span>Case study</span></li>
-            <li><a href="governance.html#dg-council">Cross-Functional Data Governance Council</a> <span>Case study</span></li>
-            <li><a href="governance.html#dg-glossary">Enterprise Glossary and Data Dictionary</a> <span>Case study</span></li>
-            <li><a href="governance.html#nyc311-glossary">NYC 311 Business Glossary</a> <span>Public data</span></li>
+            <li><a href="governance.html#dg-reference-data">Global Reference Data Standards &amp; AI-Critical CDEs</a> <span>Case study</span></li>
+            <li><a href="governance.html#ms-reference-data">Reference Data Management &amp; Corporate Actions</a> <span>Case study</span></li>
+            <li><a href="governance.html#gs-regulatory-reporting">Client Regulatory Reporting &amp; Compliance (Dodd-Frank, FATCA)</a> <span>Case study</span></li>
+            <li><a href="governance.html#dg-policy">Data Governance Policy &amp; Standards</a> <span>Public data</span></li>
+            <li><a href="governance.html#dg-tom">Target Operating Model &amp; Logical Data Model</a> <span>Public data</span></li>
+            <li><a href="governance.html#ref-golden-record">Reference Data Golden Record (LEI / MIC)</a> <span>Public data</span></li>
           </ul>
         </div>
         <div class="teaser__col">
-          <h3>Data Quality</h3>
-          <p>Rules, lineage, monitoring, reporting.</p>
+          <h3>2 · Data Quality Rules &amp; Scorecards</h3>
+          <p>Rules mapped to CDEs, scorecards, issue management and data contracts.</p>
           <ul>
             <li><a href="governance.html#dq-lineage-quality">Data Lineage and Data Quality Controls</a> <span>Case study</span></li>
-            <li><a href="governance.html#nyc311-dq">NYC 311 Data Quality Checks</a> <span>Public data</span></li>
-            <li><a href="governance.html#contract-keeper">Contract Keeper</a> <span>Coming soon</span></li>
-            <li><a href="governance.html#assurance-board">Assurance Board</a> <span>Coming soon</span></li>
+            <li><a href="governance.html#ubs-recon-exception">BCBS 239 Reconciliation &amp; Exception Reporting</a> <span>Case study</span></li>
+            <li><a href="governance.html#ubs-dq-function">Data Quality Function &amp; Automated Monitoring</a> <span>Case study</span></li>
+            <li><a href="governance.html#ms-issue-incident">Data Quality Issue &amp; Incident Management</a> <span>Case study</span></li>
+            <li><a href="governance.html#nyc311-dq">NYC 311 Data Quality Rules, Scorecard &amp; Issue Log</a> <span>Public data</span></li>
+            <li><a href="governance.html#contract-keeper">Contract Keeper: Data Contracts for CDEs</a> <span>Public data</span></li>
+          </ul>
+        </div>
+        <div class="teaser__col">
+          <h3>3 · Data Ownership &amp; Stewardship</h3>
+          <p>Owners and stewards, council, glossary and steward review.</p>
+          <ul>
+            <li><a href="governance.html#dg-council">Cross-Functional Data Governance Council</a> <span>Case study</span></li>
+            <li><a href="governance.html#dg-glossary">Enterprise Glossary, Data Dictionary &amp; CDEs</a> <span>Case study</span></li>
+            <li><a href="governance.html#nyc311-glossary">Business Glossary with AI-Drafted Terms &amp; Steward Review</a> <span>Public data</span></li>
+          </ul>
+        </div>
+        <div class="teaser__col">
+          <h3>4 · Governance Automation</h3>
+          <p>Lineage as code, policy-as-code checks and AI-assisted metadata with human review.</p>
+          <ul>
+            <li><a href="governance.html#reg-lineage">Regulatory Reporting Lineage (BCBS 239-style)</a> <span>Public data</span></li>
+            <li><a href="governance.html#gov-automation">Governance Checks in CI (Policy-as-Code)</a> <span>Public data</span></li>
           </ul>
         </div>
       </div>
+      <nav class="domain-chips" aria-label="Browse governance work by domain">
+        <span class="domain-chips__label">Browse by domain</span>
+        <a class="domain-chip" href="governance.html#policy">Policy &amp; Operating Model</a>
+        <a class="domain-chip" href="governance.html#data-quality">Data Quality</a>
+        <a class="domain-chip" href="governance.html#stewardship">Ownership &amp; Stewardship</a>
+        <a class="domain-chip" href="governance.html#automation">Governance Automation</a>
+        <a class="domain-chip" href="governance.html#regulatory-reporting">Regulatory Reporting</a>
+        <a class="domain-chip" href="governance.html#reference-data">Reference Data</a>
+      </nav>
       <div class="teaser__cta"><a href="governance.html" class="btn btn--navy">See the governance &amp; quality work →</a></div>
     </div>
   </section>
@@ -375,11 +406,11 @@ var PROJECTS = [
     label:"Independent project", source:"Oct 2026",
     tagline:"A proof of concept in which AI agents review delivery problems, recommend a policy-compliant fix, escalate when needed, and draft the customer message.",
     skills:["Multi-agent orchestration","LangGraph","Policy lookup","Responsible AI guardrails","Human escalation"] },
-  { id:"lab-01", category:"AI Governance", categories:["concept","ai-governance"],
-    title:"Purgatory Check",
+  { id:"lab-05", category:"AI Governance", categories:["concept","ai-governance"],
+    title:"Risk Ledger",
     label:"Independent concept", source:"Independent concept",
-    tagline:"A short diagnostic that shows why an AI pilot is stuck before the prompt, and which governance work to do next.",
-    skills:["Assessment design","Scoring rubrics","Python","Streamlit","Pilot Purgatory"] },
+    tagline:"An AI use-case risk register that sorts each use case into an EU AI Act tier and maps its controls to the NIST AI RMF. Planned v2: link each use case to its datasets through lineage and add ISO/IEC 42001.",
+    skills:["EU AI Act","NIST AI RMF","Risk tiering","Model risk","Python"] },
   { id:"lab-06", category:"AI Governance", categories:["concept","ai-governance"],
     title:"Agent Gatekeeper",
     label:"Independent concept", source:"Independent concept",
