@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Governance &amp; Data Quality · Nikunj Desai</title>
+<meta name="description" content="Data governance and data quality case studies and public-data projects by Nikunj Desai: operating model, council, glossary, policy, quality rules, lineage, monitoring and reporting.">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23fafaf7'%3END%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__brand">Nikunj Desai<span class="dot">.</span> <span class="role">governance portfolio</span></a>
+    <button class="nav__hamburger" id="navHamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="governance.html" class="nav__active">Governance &amp; Quality</a></li>
+      <li><a href="index.html#projects">AI &amp; ML</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="https://cal.com/nikunj-desai/quick-meeting" class="nav__cta" target="_blank" rel="noreferrer">Book a call</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero hero--page" id="hero">
+  <div class="hero__content">
+    <span class="hero__badge">Data Governance &amp; Data Quality</span>
+    <h1 class="hero__title">Trusted data, clear ownership</h1>
+    <p class="hero__tagline">Case studies from Marsh McLennan, and hands-on projects on public data that you can open on GitHub.</p>
+    <div class="roles-fit" aria-label="Roles I fit">
+      <span class="roles-fit__label">Roles I fit</span>
+      <span class="hero__role">Data Governance Lead</span>
+      <span class="hero__role">Data Quality Manager</span>
+      <span class="hero__role">AI Governance Lead</span>
+    </div>
+    <div class="hero__ctas">
+      <a href="https://cal.com/nikunj-desai/quick-meeting" class="btn btn--primary" target="_blank" rel="noreferrer">Book a call</a>
+      <a href="https://www.linkedin.com/in/desainikunj/" class="btn btn--secondary" target="_blank" rel="noreferrer">LinkedIn</a>
+    </div>
+    <div class="subnav" style="margin-top:1.4rem;">
+      <a href="#governance">Governance</a>
+      <a href="#data-quality">Data Quality</a>
+      <a href="#thought-leadership">Writing &amp; podcast</a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="section" id="governance">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Part 1</span>
+        <h2>Governance</h2>
+        <p class="sub">Operating model · council · glossary and dictionary · policy</p>
+      </div>
+      <div class="group-head"><h3>Case studies</h3><span class="meta">Marsh McLennan · 2022–Oct 2025</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="dg-operating-model">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Operating model</span></div>
+          <h4>Enterprise Data Governance Operating Model</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Applications shared business data with no common rulebook, and ownership was unclear.</dd><dt>My role</dt><dd>Designed the operating model and the owner and steward roles.</dd><dt>Approach</dt><dd>One intake path for new data; critical data elements chosen from real use cases.</dd><dt>Tools</dt><dd>Informatica CDGC · Databricks</dd><dt>Outcome</dt><dd>Every governed element gets a steward plus quality, lineage and privacy controls before use.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>New data requirements follow one path: define the term, decide whether it is governed, assign a steward, then apply quality, lineage and protection controls before consumption applications use it. System-generated fields stay out of the deeper control set, so effort goes to the data the business relies on.</p><img src="assets/dg-operating-model.svg" alt="Operating model: use cases, glossary and dictionary, critical data elements, controls, consumption applications" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="dg-council">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Council</span></div>
+          <h4>Cross-Functional Data Governance Council</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>New product and regional requirements had no single forum, so definitions drifted.</dd><dt>My role</dt><dd>Coordinated the council and its reviews of new requirements and definitions.</dd><dt>Approach</dt><dd>Standing council of business, analytics, architecture and operations leaders.</dd><dt>Tools</dt><dd>Business glossary · Change control</dd><dt>Outcome</dt><dd>A durable forum for dictionary decisions instead of one-off project negotiations.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true" title="Employer work: materials stay confidential">Employer work · confidential</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Intake came from consumption use cases, data-capture projects and regional data leads. The council reviewed proposed elements against agreed business use cases, approved what joined the enterprise master, then applied stewardship, quality, lineage and privacy controls.</p><img src="assets/dg-council-process.svg" alt="Council process: intake, review and approval, adopt in the enterprise master, govern" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="dg-glossary">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary &amp; dictionary</span></div>
+          <h4>Enterprise Glossary and Data Dictionary</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>The same business concepts were named and defined differently across applications.</dd><dt>My role</dt><dd>Led the work to agree definitions and map them to the dictionary and physical fields.</dd><dt>Approach</dt><dd>Council-approved definitions; moved from Excel glossaries to a governed catalog.</dd><dt>Tools</dt><dd>Informatica CDGC · Databricks</dd><dt>Outcome</dt><dd>Standardized 400+ data terms into 80 enterprise definitions.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--outline" href="#nyc311-glossary" title="See the NYC 311 glossary project">Public version →</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Project-level term lists were reconciled with the enterprise dictionary before new fields were added. Moving glossary and dictionary management onto Informatica CDGC and Databricks improved scalability, auditability and end-to-end lineage.</p><img src="assets/dg-glossary.svg" alt="Glossary standardization: scattered terms, council-approved glossary, data dictionary, applications" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data and public frameworks</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="nyc311-glossary">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Glossary &amp; dictionary</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>NYC 311 Business Glossary and Data Dictionary</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Open 311 data has field names but no agreed business definitions or owners.</dd><dt>My role</dt><dd>Designed the template and wrote the terms, roles and workflow.</dd><dt>Approach</dt><dd>Glossary linked to source fields, data quality rules and sensitivity levels.</dd><dt>Tools</dt><dd>CSV · Markdown · YAML rule links</dd><dt>Outcome</dt><dd>19 business terms, 18 dictionary fields, and a propose → review → approve → publish workflow.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/business-glossary" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Each term has a definition, an owner role, a steward role, its source field, the data quality rule that enforces it, a sensitivity level and a status. Address and coordinates are marked Restricted because they can point to a private residence.</p><p>The template columns are reusable for any domain.</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="risk-ledger">
+          <div class="dg-card__kind">Independent concept</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--gov">Policy</span></div>
+          <h4>Risk Ledger: AI Use-Case Register</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>AI policy is hard to apply use case by use case without a shared register.</dd><dt>My role</dt><dd>Designing the register and its control mapping.</dd><dt>Approach</dt><dd>Sort each use case into an EU AI Act tier and map its controls to the NIST AI RMF.</dd><dt>Tools</dt><dd>EU AI Act · NIST AI RMF · Python</dd><dt>Outcome</dt><dd>Planned: a register template and worked examples on public use cases.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="data-quality">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Part 2</span>
+        <h2>Data Quality</h2>
+        <p class="sub">Rules · lineage · monitoring · reporting</p>
+      </div>
+      <div class="group-head"><h3>Case studies</h3><span class="meta">Marsh McLennan · 2022–Oct 2025</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="dq-lineage-quality">
+          <div class="dg-card__kind">Marsh McLennan · 2022–Oct 2025</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Lineage</span><span class="topic-pill topic-pill--dq">Rules</span></div>
+          <h4>Data Lineage and Data Quality Controls</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Teams could not see where bad data entered the flow or which consumers it hit.</dd><dt>My role</dt><dd>Set the lineage and quality requirements for governed and critical data.</dd><dt>Approach</dt><dd>System- and element-level lineage from source to consumption, with quality rules attached.</dd><dt>Tools</dt><dd>Informatica CDGC · Databricks</dd><dt>Outcome</dt><dd>Quality issues traced back to source instead of patched in each downstream system.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--outline" href="#nyc311-dq" title="See the NYC 311 checks project">Public version →</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>New dictionary items and critical elements required a quality assessment, with rules and metrics set by business line and geography where needed. The work also covered management-information reporting, data quality standards and KPI frameworks for a single view of data health.</p><img src="assets/dq-lineage-quality.svg" alt="Lineage: source systems, integration, consumption applications, with quality rules underneath" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <div class="group-head"><h3>Independent projects</h3><span class="meta">Public data and public frameworks</span></div>
+      <div class="dg-grid">
+        <article class="dg-card" id="nyc311-dq">
+          <div class="dg-card__kind">Independent project · public data</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Rules</span><span class="topic-pill topic-pill--dq">Monitoring</span><span class="status-pill status-pill--built">Materials on GitHub</span></div>
+          <h4>NYC 311 Data Quality Checks</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>City 311 reporting is only as good as its dates, statuses and locations.</dd><dt>My role</dt><dd>Defined the rules, built the checks and wrote the findings.</dd><dt>Approach</dt><dd>15 rules across completeness, validity, uniqueness, consistency and timeliness on 50,000 requests.</dd><dt>Tools</dt><dd>Python · pandas · YAML rules · Socrata API</dd><dt>Outcome</dt><dd>13 of 15 rules passed; 5,263 aged open requests and 634 status conflicts flagged, broken down by agency.</dd></dl>
+          <div class="dg-card__actions">
+            <a class="btn btn--sm btn--navy" href="https://github.com/nikunjdesai-art/data-governance-portfolio/tree/main/nyc311-data-quality" target="_blank" rel="noreferrer">View on GitHub</a>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>Run of 10 Dec 2026 on 50,000 requests created 1–5 Nov 2026:</p>
+<ul>
+<li>5,263 requests (10.53%) not Closed more than 30 days after creation; 45% sit with one agency.</li>
+<li>634 rows (1.27%) have a closure date but a non-Closed status; 85% from one agency.</li>
+<li>768 rows (1.54%) missing coordinates; 16 rows closed before they were created.</li>
+<li>0 duplicate keys and 0 future dates.</li>
+</ul>
+<img src="assets/nyc311-dq-failures.png" alt="Failing rows per data quality rule, NYC 311 sample" loading="lazy"></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="contract-keeper">
+          <div class="dg-card__kind">Independent concept</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Rules</span><span class="topic-pill topic-pill--dq">Monitoring</span></div>
+          <h4>Contract Keeper: Data Contracts</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Downstream reports break when an upstream dataset changes without warning.</dd><dt>My role</dt><dd>Designing the contracts, checks and escalation path.</dd><dt>Approach</dt><dd>Data contracts on an open dataset, with a named owner and automated checks.</dd><dt>Tools</dt><dd>Great Expectations / Soda Core · dbt · SQL</dd><dt>Outcome</dt><dd>Planned: contract files, automated checks and a breach runbook.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+            </details>
+          </div>
+        </article>
+        <article class="dg-card" id="assurance-board">
+          <div class="dg-card__kind">Independent concept</div>
+          <div class="dg-card__top"><span class="topic-pill topic-pill--dq">Reporting</span></div>
+          <h4>Assurance Board: Governance KPIs</h4>
+          <dl class="dg-facts"><dt>Problem</dt><dd>Quality, lineage and AI-risk metrics live in different places, with no single view.</dd><dt>My role</dt><dd>Designing the KPI set and the dashboard.</dd><dt>Approach</dt><dd>One executive view of quality scores, lineage coverage, open remediations and AI-risk reviews.</dd><dt>Tools</dt><dd>Tableau · Streamlit</dd><dt>Outcome</dt><dd>Planned: KPI definitions and a dashboard prototype on public data.</dd></dl>
+          <div class="dg-card__actions">
+            <span class="btn btn--sm btn--disabled" aria-disabled="true">Materials coming soon</span>
+            <details class="dg-more">
+              <summary class="btn btn--sm btn--outline"><span class="lbl">Read more</span></summary>
+              <div class="dg-more__body"><p>A concept project. Nothing is claimed as a result yet; materials will be published to GitHub when built.</p></div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <p class="disclaimer">Case studies are written in my own words and include no confidential employer or client material. Independent projects use public data only and are not employer work.</p>
+    </div>
+  </section>
+
+  <section class="section" id="thought-leadership">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Thought leadership</span>
+        <h2>Writing and podcast</h2>
+      </div>
+      <div class="thought">
+        <a href="https://www.cdomagazine.tech/opinion-analysis/how-adaptability-intelligence-helps-your-workforce-adopt-ai-for-greater-impact" target="_blank" rel="noreferrer">
+          <span class="k">CDO Magazine · Article</span>
+          <span class="t">How Adaptability Intelligence Helps Your Workforce Adopt AI for Greater Impact</span>
+          <span class="s">Why AI adoption depends on how people adapt, not just on the tools.</span>
+        </a>
+        <a href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">
+          <span class="k">Podcast · YouTube</span>
+          <span class="t">Governing Intelligence</span>
+          <span class="s">Conversations on data and AI governance with data and AI leaders.</span>
+        </a>
+      </div>
+      <div class="teaser__cta"><a href="https://cal.com/nikunj-desai/quick-meeting" class="btn btn--primary" target="_blank" rel="noreferrer">Book a call</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <h4>Nikunj Desai<span style="color: var(--color-accent);">.</span></h4>
+      <p>Data quality, data governance and AI assurance.</p>
+      <p><strong style="color:#fff;">New York</strong></p>
+    </div>
+    <div>
+      <h4>Portfolio</h4>
+      <p><a href="#governance">Governance &amp; Quality</a></p>
+      <p><a href="index.html#projects">AI &amp; ML projects</a></p>
+      <p><a href="index.html#skills">Skills</a></p>
+      <p><a href="index.html#experience">Experience</a></p>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <p><a href="https://www.linkedin.com/in/desainikunj/" target="_blank" rel="noreferrer">LinkedIn</a></p>
+      <p><a href="https://www.youtube.com/@governing-intelligence" target="_blank" rel="noreferrer">YouTube</a></p>
+      <p><a href="https://beforetheprompt.org" target="_blank" rel="noreferrer">beforetheprompt.org</a></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Nikunj Desai · Governance portfolio</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ham = document.getElementById("navHamburger"), links = document.getElementById("navLinks");
+  ham.addEventListener("click", function(){ var o = links.classList.toggle("nav__links--open"); ham.setAttribute("aria-expanded", o ? "true" : "false"); });
+  links.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ links.classList.remove("nav__links--open"); ham.setAttribute("aria-expanded", "false"); }); });
+})();
+</script>
+</body>
+</html>

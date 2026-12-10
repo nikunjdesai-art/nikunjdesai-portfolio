@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Glossary to dictionary standardization</title>
+  <desc id="d4">Scattered terms are agreed in a business glossary, mapped to an enterprise data dictionary and physical fields, then shared by capture and consumption applications.</desc>
+  <rect width="720" height="360" fill="#fafaf7"/>
+
+  <style>
+    .box { fill: #ffffff; stroke: #0f2a4a; stroke-width: 2; }
+    .box-soft { fill: #e3e8ef; stroke: #0f2a4a; stroke-width: 2; }
+    .box-accent { fill: #f4e4dd; stroke: #c85c3c; stroke-width: 2; }
+    .label { font: 700 26px Inter, "Helvetica Neue", Arial, sans-serif; fill: #0f2a4a; }
+    .small { font: 500 20px Inter, "Helvetica Neue", Arial, sans-serif; fill: #555555; }
+    .arrow { stroke: #0f2a4a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/>
+    </marker>
+  </defs>
+
+  <rect class="box-soft" x="160" y="16" width="400" height="58" rx="10"/>
+  <text class="label" x="360" y="54" text-anchor="middle">Scattered business terms</text>
+
+  <line class="arrow" x1="360" y1="74" x2="360" y2="106"/>
+
+  <rect class="box-accent" x="160" y="106" width="400" height="58" rx="10"/>
+  <text class="label" x="360" y="144" text-anchor="middle">Council-approved glossary</text>
+
+  <line class="arrow" x1="360" y1="164" x2="360" y2="196"/>
+
+  <rect class="box" x="40" y="196" width="300" height="78" rx="10"/>
+  <text class="label" x="190" y="230" text-anchor="middle">Data dictionary</text>
+  <text class="small" x="190" y="256" text-anchor="middle">Enterprise definitions</text>
+
+  <rect class="box" x="380" y="196" width="300" height="78" rx="10"/>
+  <text class="label" x="530" y="230" text-anchor="middle">Physical fields</text>
+  <text class="small" x="530" y="256" text-anchor="middle">Where the data lives</text>
+
+  <line x1="340" y1="235" x2="380" y2="235" stroke="#0f2a4a" stroke-width="2"/>
+  <polygon points="380,229 392,235 380,241" fill="#0f2a4a"/>
+  <polygon points="340,229 328,235 340,241" fill="#0f2a4a"/>
+
+  <line class="arrow" x1="190" y1="274" x2="190" y2="300"/>
+  <line class="arrow" x1="530" y1="274" x2="530" y2="300"/>
+  <line x1="190" y1="300" x2="530" y2="300" stroke="#0f2a4a" stroke-width="2"/>
+  <line class="arrow" x1="360" y1="300" x2="360" y2="320"/>
+
+  <rect class="box-soft" x="110" y="310" width="500" height="40" rx="10"/>
+  <text class="small" x="360" y="337" text-anchor="middle">Shared by capture and consumption applications</text>
+</svg>
