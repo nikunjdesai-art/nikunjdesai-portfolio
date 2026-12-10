@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d">
+  <title id="t">Assurance Board</title>
+  <desc id="d">A governance KPI dashboard wireframe with tiles for data quality, open remediations, lineage coverage and AI-risk reviews, each with an owner.</desc>
+  <rect width="720" height="420" fill="#fafaf7"/>
+  <style>
+    .box{fill:#fff;stroke:#0f2a4a;stroke-width:2}
+    .soft{fill:#e3e8ef;stroke:#0f2a4a;stroke-width:2}
+    .acc{fill:#f4e4dd;stroke:#c85c3c;stroke-width:2}
+    .dash{fill:#fafaf7;stroke:#c85c3c;stroke-width:2;stroke-dasharray:7 5}
+    .l{font:700 24px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .m{font:700 20px Inter,"Helvetica Neue",Arial,sans-serif;fill:#0f2a4a}
+    .s{font:500 19px Inter,"Helvetica Neue",Arial,sans-serif;fill:#555}
+    .a{stroke:#0f2a4a;stroke-width:2;fill:none;marker-end:url(#ar)}
+    .p{stroke:#c85c3c;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/></marker></defs>
+
+  <rect class="soft" x="16" y="16" width="688" height="56" rx="10"/><text class="l" x="360" y="52" text-anchor="middle">Assurance Board</text>
+  <rect class="box" x="16" y="88" width="332" height="140" rx="10"/>
+  <text class="m" x="182" y="124" text-anchor="middle">Data quality</text>
+  <text class="s" x="182" y="152" text-anchor="middle">Completeness · validity</text>
+  <text class="s" x="182" y="176" text-anchor="middle">Uniqueness · timeliness</text>
+  <text class="s" x="182" y="204" text-anchor="middle">Owner: quality lead</text>
+  <rect class="box" x="372" y="88" width="332" height="140" rx="10"/>
+  <text class="m" x="538" y="124" text-anchor="middle">Open remediations</text>
+  <text class="s" x="538" y="152" text-anchor="middle">Contract breaches by age</text>
+  <text class="s" x="538" y="176" text-anchor="middle">and severity</text>
+  <text class="s" x="538" y="204" text-anchor="middle">Owner: data steward</text>
+  <rect class="acc" x="16" y="244" width="332" height="140" rx="10"/>
+  <text class="m" x="182" y="280" text-anchor="middle">Lineage coverage</text>
+  <text class="s" x="182" y="308" text-anchor="middle">Critical data elements</text>
+  <text class="s" x="182" y="332" text-anchor="middle">traced source to use</text>
+  <text class="s" x="182" y="360" text-anchor="middle">Owner: catalog steward</text>
+  <rect class="acc" x="372" y="244" width="332" height="140" rx="10"/>
+  <text class="m" x="538" y="280" text-anchor="middle">AI-risk reviews</text>
+  <text class="s" x="538" y="308" text-anchor="middle">Open use-case reviews</text>
+  <text class="s" x="538" y="332" text-anchor="middle">and policy decisions</text>
+  <text class="s" x="538" y="360" text-anchor="middle">Owner: risk lead</text>
+</svg>
