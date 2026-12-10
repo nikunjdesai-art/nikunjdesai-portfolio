@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Data governance council process</title>
+  <desc id="d2">Intake from use cases, capture projects, and regional leads moves through council review and approval, adoption in the enterprise master, and ongoing quality, lineage, stewardship, and privacy controls.</desc>
+  <rect width="720" height="420" fill="#fafaf7"/>
+
+  <style>
+    .box { fill: #ffffff; stroke: #0f2a4a; stroke-width: 2; }
+    .box-soft { fill: #e3e8ef; stroke: #0f2a4a; stroke-width: 2; }
+    .box-accent { fill: #f4e4dd; stroke: #c85c3c; stroke-width: 2; }
+    .label { font: 700 26px Inter, "Helvetica Neue", Arial, sans-serif; fill: #0f2a4a; }
+    .small { font: 500 20px Inter, "Helvetica Neue", Arial, sans-serif; fill: #555555; }
+    .arrow { stroke: #0f2a4a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/>
+    </marker>
+  </defs>
+
+  <text class="small" x="360" y="28" text-anchor="middle">INTAKE</text>
+
+  <rect class="box-soft" x="16" y="44" width="220" height="78" rx="10"/>
+  <text class="label" x="126" y="76" text-anchor="middle">Use cases</text>
+  <text class="small" x="126" y="102" text-anchor="middle">Consumption needs</text>
+
+  <rect class="box-soft" x="250" y="44" width="220" height="78" rx="10"/>
+  <text class="label" x="360" y="76" text-anchor="middle">Capture projects</text>
+  <text class="small" x="360" y="102" text-anchor="middle">New data requests</text>
+
+  <rect class="box-soft" x="484" y="44" width="220" height="78" rx="10"/>
+  <text class="label" x="594" y="76" text-anchor="middle">Regional leads</text>
+  <text class="small" x="594" y="102" text-anchor="middle">Local requirements</text>
+
+  <line class="arrow" x1="126" y1="122" x2="126" y2="156"/>
+  <line class="arrow" x1="360" y1="122" x2="360" y2="156"/>
+  <line class="arrow" x1="594" y1="122" x2="594" y2="156"/>
+  <line x1="126" y1="156" x2="594" y2="156" stroke="#0f2a4a" stroke-width="2"/>
+  <line class="arrow" x1="360" y1="156" x2="360" y2="184"/>
+
+  <rect class="box-accent" x="140" y="184" width="440" height="78" rx="10"/>
+  <text class="label" x="360" y="216" text-anchor="middle">Council review and approval</text>
+  <text class="small" x="360" y="244" text-anchor="middle">Business, analytics, architecture, operations</text>
+
+  <line class="arrow" x1="360" y1="262" x2="360" y2="290"/>
+
+  <rect class="box" x="140" y="290" width="440" height="50" rx="10"/>
+  <text class="label" x="360" y="323" text-anchor="middle">Adopt in the enterprise master</text>
+
+  <line class="arrow" x1="360" y1="340" x2="360" y2="368"/>
+  <rect class="box-soft" x="80" y="368" width="560" height="40" rx="10"/>
+  <text class="small" x="360" y="395" text-anchor="middle">Then govern: quality · lineage · stewardship · privacy</text>
+</svg>

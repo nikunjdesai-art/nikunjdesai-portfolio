@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Source to consumption lineage with quality controls</title>
+  <desc id="d3">Data moves from source systems through enterprise integration to consumption applications. Critical data elements carry lineage and quality checks along the path.</desc>
+  <rect width="720" height="400" fill="#fafaf7"/>
+
+  <style>
+    .box { fill: #ffffff; stroke: #0f2a4a; stroke-width: 2; }
+    .box-soft { fill: #e3e8ef; stroke: #0f2a4a; stroke-width: 2; }
+    .box-accent { fill: #f4e4dd; stroke: #c85c3c; stroke-width: 2; }
+    .label { font: 700 26px Inter, "Helvetica Neue", Arial, sans-serif; fill: #0f2a4a; }
+    .small { font: 500 20px Inter, "Helvetica Neue", Arial, sans-serif; fill: #555555; }
+    .arrow { stroke: #0f2a4a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0f2a4a"/>
+    </marker>
+  </defs>
+
+  <rect class="box-accent" x="80" y="16" width="560" height="58" rx="10"/>
+  <text class="label" x="360" y="54" text-anchor="middle">Critical data elements, with lineage</text>
+
+  <line x1="126" y1="74" x2="126" y2="100" stroke="#c85c3c" stroke-width="2"/>
+  <line x1="360" y1="74" x2="360" y2="100" stroke="#c85c3c" stroke-width="2"/>
+  <line x1="594" y1="74" x2="594" y2="100" stroke="#c85c3c" stroke-width="2"/>
+  <line x1="126" y1="74" x2="594" y2="74" stroke="#c85c3c" stroke-width="2"/>
+
+  <rect class="box-soft" x="16" y="108" width="220" height="90" rx="10"/>
+  <text class="label" x="126" y="148" text-anchor="middle">Source systems</text>
+  <text class="small" x="126" y="176" text-anchor="middle">Where data originates</text>
+
+  <line class="arrow" x1="236" y1="153" x2="250" y2="153"/>
+
+  <rect class="box" x="250" y="108" width="220" height="90" rx="10"/>
+  <text class="label" x="360" y="144" text-anchor="middle">Enterprise</text>
+  <text class="label" x="360" y="172" text-anchor="middle">integration</text>
+
+  <line class="arrow" x1="470" y1="153" x2="484" y2="153"/>
+
+  <rect class="box-soft" x="484" y="108" width="220" height="90" rx="10"/>
+  <text class="label" x="594" y="144" text-anchor="middle">Consumption</text>
+  <text class="label" x="594" y="172" text-anchor="middle">applications</text>
+
+  <line class="arrow" x1="360" y1="198" x2="360" y2="236"/>
+
+  <rect class="box" x="80" y="236" width="560" height="90" rx="10"/>
+  <text class="label" x="360" y="276" text-anchor="middle">Quality rules and assessments</text>
+  <text class="small" x="360" y="306" text-anchor="middle">Traced back to source when something fails</text>
+</svg>
